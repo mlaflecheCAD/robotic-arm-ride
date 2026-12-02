@@ -1,0 +1,159 @@
+/** Pin-to-pin duct path for panel wire number k (mm points). */
+function rcPwPoints(L is map, PA is map, PB is map, k is number) returns array
+{
+    // door-to-door jumper (both ends on door operators): straight across the back of the door, no duct
+    if (PA.d[1] > 0.7 && PB.d[1] > 0.7)
+    {
+        const off = 25 + (k % 4) * 4;
+        return [PA.p, PA.p + PA.d * off, PB.p + PB.d * off, PB.p];
+    }
+    const face = L.panelFace;
+    const dd = L.ductDepth;
+    const dw = L.ductWidth;
+    const xMid = (L.vDuctX[0] + L.vDuctX[1]) / 2;
+            // lane inside the duct: 6 depth positions x 5 width positions
+    const yW = face - 8 - (k % 6) * (dd - 16) / 5;
+    const zo = ((k * 3) % 5 - 2) * (dw - 14) / 4;
+    const xo = ((k * 2) % 5 - 2) * (dw - 14) / 4;
+    // each end: the points from the pin into the duct, and where it enters the duct system
+    var ends = [];
+    for (var key in [0, 1])
+    {
+        const P = (key == 0 ? PA : PB);
+        const pp = P.p;
+        var lead = [];
+        var entry;
+        var vertical = false;
+        if (P.d[1] > 0.7)
+        {
+            // door operator: back of the contact block, harness loop across to the left duct at the hinge side
+            // straight in from the contact block, then sideways at that depth to just beside the left duct, then into its
+            // lane: never doubles back in depth (a cusp there made the guide fit fail with the door closed)
+            lead = [pp, pp + vector(0, 30, 0), vector(L.vDuctX[0] + dw / 2 + 25, pp[1] + 30, pp[2])];
+            entry = vector(L.vDuctX[0] + xo, yW, pp[2]);
+            vertical = true;
+        }
+        else
+        {
+            var zd = undefined;
+            for (var z in L.hDuctZ)
+            {
+                if (P.d[2] > 0 && z > pp[2] && (zd == undefined || z < zd))
+                    zd = z;
+                if (P.d[2] <= 0 && z < pp[2] && (zd == undefined || z > zd))
+                    zd = z;
+            }
+            if (zd == undefined)
+                zd = L.hDuctZ[0];
+            const xin = min(max(pp[0], L.hDuctX[0] + 10), L.hDuctX[1] - 10);
+            // straight out of the pin (the routing library's 10 mm stub + 15 mm), then a diagonal into the duct lane at the duct wall,
+            // so every corner can carry the minimum bend radius (a sideways step right after the stub = bendError)
+            // one diagonal from the straight pin lead into the lane (a 7 mm step to the duct wall + 90 deg turn was an R 3 corner)
+            lead = [pp, pp + P.d * 25];
+            entry = vector(xin, yW, zd + zo);
+        }
+        ends = append(ends, { "lead" : lead, "entry" : entry, "vertical" : vertical });
+    }
+    var A = ends[0];
+    var B = ends[1];
+    // two pins on the same duct close together: spread the duct entries 30 mm outward so the wire's U-turn in the
+    // duct is at least 60 mm wide (a 4 mm U was a 2 mm radius)
+    if (!A.vertical && !B.vertical && abs(A.entry[2] - B.entry[2]) < 1 && abs(A.entry[0] - B.entry[0]) < 60)
+    {
+        const sg = B.entry[0] >= A.entry[0] ? 1 : -1;
+        A.entry = A.entry - vector(sg * 30, 0, 0);
+        B.entry = B.entry + vector(sg * 30, 0, 0);
+    }
+    var mid = [];
+    const sameDuct = !A.vertical && !B.vertical && abs(A.entry[2] - B.entry[2]) < 1;
+    if (!sameDuct)
+    {
+        const side = (A.vertical || B.vertical) ? 0 : ((A.entry[0] + B.entry[0]) / 2 < xMid ? 0 : 1);
+        const xs = L.vDuctX[side] + xo;
+        mid = [vector(xs, yW, A.entry[2]), vector(xs, yW, B.entry[2])];
+    }
+    return concatenateArrays([A.lead, [A.entry], mid, [B.entry], reverse(B.lead)]);
+}
+
+/** Polyline -> guide spline points: straight legs + true circular arcs of radius R (less where legs are short). */
+function rcArcPath(pts is array, R0 is number) returns array
+{
+    var tp = [[pts[0], pts[0], pts[0], []]];
+    for (var i = 1; i < size(pts) - 1; i += 1)
+    {
+        const a = pts[i] - pts[i - 1];
+        const b = pts[i + 1] - pts[i];
+        if (norm(a) < 1e-6 || norm(b) < 1e-6)
+            continue;
+        const ah = normalize(a);
+        const bh = normalize(b);
+        const th = acos(max(-1, min(1, dot(ah, bh))));
+        // straight on, or a full reversal (no defined bend plane: normalize() of a zero vector) -> keep the vertex
+        if (th < 0.5 * degree || th > 179 * degree || norm(bh - ah * dot(ah, bh)) < 1e-9)
+        {
+            tp = append(tp, [pts[i], pts[i], pts[i], []]);
+            continue;
+        }
+        const tn = tan(th / 2);
+        const R = min(R0, 0.45 * min(norm(a), norm(b)) / tn);
+        const t = R * tn;
+        const T1 = pts[i] - ah * t;
+        const n1 = normalize(bh - ah * dot(ah, bh));
+        const C = T1 + n1 * R;
+        var arc = [];
+        const na = max(4, ceil(th / (10 * degree)));
+        for (var k = 0; k <= na; k += 1)
+        {
+            const ph = th * k / na;
+            arc = append(arc, C - n1 * R * cos(ph) + ah * R * sin(ph));
+        }
+        tp = append(tp, [T1, pts[i], pts[i] + bh * t, arc]);
+    }
+    const pe = pts[size(pts) - 1];
+    tp = append(tp, [pe, pe, pe, []]);
+    var p3 = [];
+    for (var i = 0; i < size(tp); i += 1)
+    {
+        if (i > 0)
+        {
+            const s0 = tp[i - 1][2];
+            const s1 = tp[i][0];
+            const Ls = norm(s1 - s0);
+            // straight run: points 8 mm off each tangent point then every <= 100 mm (ported from the trailer's 0.3 in;
+            // 0.5 mm offsets made the fit wiggle into 2 mm radii and the routing library's cable sweep failed)
+            if (Ls > 20)
+            {
+                const u = (s1 - s0) / Ls;
+                p3 = append(p3, s0 + u * 8);
+                const n = max(1, ceil((Ls - 16) / 100));
+                for (var k = 1; k < n; k += 1)
+                    p3 = append(p3, s0 + u * (8 + (Ls - 16) * k / n));
+                p3 = append(p3, s1 - u * 8);
+            }
+        }
+        if (size(tp[i][3]) == 0)
+            p3 = append(p3, tp[i][1]);
+        else
+            for (var q in tp[i][3])
+                p3 = append(p3, q);
+    }
+    var clean = [p3[0]];
+    for (var i = 1; i < size(p3); i += 1)
+        if (norm(p3[i] - clean[size(clean) - 1]) > 2)
+            clean = append(clean, p3[i]);
+    return clean;
+}
+
+/** Pin table from the elecPin mate connectors. */
+function rcPinTable(context is Context) returns map
+{
+    var pins = {};
+    for (var q in evaluateQuery(context, qHasAttribute(qBodyType(qEverything(EntityType.BODY), BodyType.MATE_CONNECTOR), "elecPin")))
+    {
+        const key = getAttribute(context, { "entity" : q, "name" : "elecPin" });
+        const cs = evMateConnector(context, { "mateConnector" : q });
+        pins[key] = { "p" : cs.origin / millimeter, "d" : cs.zAxis };
+    }
+    return pins;
+}
+

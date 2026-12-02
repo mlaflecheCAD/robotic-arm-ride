@@ -1,0 +1,24 @@
+Wire,From Ref,From Pin,To Ref,To Pin,Color,Gauge,Stripe,Signal
+601,X31,1,S0,11,Orange,18,,Console E-stop S0 ch A out
+602,X31,2,S0,12,Orange,18,,Console E-stop S0 ch A return
+603,X31,3,S0,21,Orange,18,,Console E-stop S0 ch B out
+604,X31,4,S0,22,Orange,18,,Console E-stop S0 ch B return
+605,X31,5,S1,13,Orange,18,,Two-hand left out
+606,X31,6,S1,14,Orange,18,,Two-hand left (DISPATCH S1)
+607,X31,7,S2,13,Orange,18,,Two-hand right out
+608,X31,8,S2,14,Orange,18,,Two-hand right (DISPATCH S2)
+609,X31,9,S3,11,Orange,18,,Ride stop out
+610,X31,10,S3,12,Orange,18,,"Ride stop S3 (NC, STOP 1)"
+611,X31,11,S5,13,Orange,18,,Mode key out
+612,X31,12,S5,14,Orange,18,,Mode key S5 MAINT
+613,X31,13,S4,13,Blue,18,,+24 V console operators
+614,X31,14,S4,14,Blue,18,,Restraint unlock key S4
+615,X31,15,S6,14,Blue,18,,Fault reset S6
+616,X31,16,H31,X1,Blue,18,,Ready to dispatch H31
+617,X31,17,H32,X1,Blue,18,,Ride fault H32
+618,X31,18,H33,X1,Blue,18,,Restraints locked H33
+619,X31,19,H31,X2,White,18,Blue,0 V console lights
+620,S4,13,S6,13,Blue,18,,+24 V jumper S4 to S6
+621,H31,X2,H32,X2,White,18,Blue,0 V jumper H31 to H32
+622,H32,X2,H33,X2,White,18,Blue,0 V jumper H32 to H33
+623,X31,19,PE31,1,Green,14,Yellow,spare core to PE (shield drain)

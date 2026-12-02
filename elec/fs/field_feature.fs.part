@@ -1,0 +1,222 @@
+
+// ============================== Ride Control Field ==============================
+function rfBox(context is Context, id is Id, a is Vector, b is Vector, name is string, c is Color, parts is box) returns Query
+{
+    fCuboid(context, id, { "corner1" : a * meter, "corner2" : b * meter });
+    const q = qCreatedBy(id, EntityType.BODY);
+    parts[] = append(parts[], [q, name, c]);
+    return q;
+}
+
+function rfCyl(context is Context, id is Id, a is Vector, b is Vector, r is number, name is string, c is Color, parts is box) returns Query
+{
+    fCylinder(context, id, { "bottomCenter" : a * meter, "topCenter" : b * meter, "radius" : r * meter });
+    const q = qCreatedBy(id, EntityType.BODY);
+    parts[] = append(parts[], [q, name, c]);
+    return q;
+}
+
+function rfRounded(pts0 is array, r is number) returns array
+{
+    var pts = [pts0[0]];
+    for (var i = 1; i < size(pts0); i += 1)
+        if (norm(pts0[i] - pts[size(pts) - 1]) > 1)
+            pts = append(pts, pts0[i]);
+    var out = [pts[0]];
+    for (var i = 1; i < size(pts) - 1; i += 1)
+    {
+        const a = pts[i - 1];
+        const b = pts[i];
+        const c = pts[i + 1];
+        const rr = min(r, min(norm(b - a), norm(c - b)) * 0.45);
+        const p0 = b + normalize(a - b) * rr;
+        const p2 = b + normalize(c - b) * rr;
+        const last = out[size(out) - 1];
+        const ns = floor(norm(p0 - last) / 150);
+        for (var k = 1; k <= ns; k += 1)
+            out = append(out, last + (p0 - last) * (k / (ns + 1)));
+        for (var k = 0; k <= 6; k += 1)
+        {
+            const t = k / 6;
+            out = append(out, p0 * (1 - t) * (1 - t) + b * 2 * t * (1 - t) + p2 * t * t);
+        }
+    }
+    const last = out[size(out) - 1];
+    const e = pts[size(pts) - 1];
+    const ns = floor(norm(e - last) / 150);
+    for (var k = 1; k <= ns; k += 1)
+        out = append(out, last + (e - last) * (k / (ns + 1)));
+    out = append(out, e);
+    var clean = [out[0]];
+    for (var i = 1; i < size(out); i += 1)
+        if (norm(out[i] - clean[size(clean) - 1]) > 1)
+            clean = append(clean, out[i]);
+    return clean;
+}
+
+/** Own sweep for cables that carry no routing conductors (PROFINET, KUKA motor / data cables); points in mm. */
+function rfSweep(context is Context, id is Id, pts0 is array, rOut is number, name is string, c is Color, parts is box) returns number
+{
+    const pts = rfRounded(pts0, max(60, 10 * rOut));
+    var wpts = [];
+    for (var p in pts)
+        wpts = append(wpts, p * millimeter);
+    opFitSpline(context, id + "path", { "points" : wpts });
+    const pe = qCreatedBy(id + "path", EntityType.EDGE);
+    const len = evLength(context, { "entities" : pe }) / meter;
+    const t0 = normalize(pts[1] - pts[0]);
+    const sk = newSketchOnPlane(context, id + "prof", { "sketchPlane" : plane(pts[0] * millimeter, t0, perpendicularVector(t0)) });
+    skCircle(sk, "o", { "center" : vector(0, 0) * millimeter, "radius" : rOut * millimeter });
+    skSolve(sk);
+    opSweep(context, id + "sw", { "profiles" : qSketchRegion(id + "prof"), "path" : pe });
+    opDeleteBodies(context, id + "clean", { "entities" : qUnion([qCreatedBy(id + "prof", EntityType.BODY), qCreatedBy(id + "path", EntityType.BODY)]) });
+    parts[] = append(parts[], [qCreatedBy(id + "sw", EntityType.BODY), name ~ " (" ~ toString(roundToPrecision(len, 1)) ~ " m)", c]);
+    return len;
+}
+
+function rfPin(context is Context, id is Id, ref is string, pin is string, pd is array)
+{
+    const p = vector(pd[0][0], pd[0][1], pd[0][2]);
+    const d = normalize(vector(pd[1][0], pd[1][1], pd[1][2]));
+    opMateConnector(context, id, { "coordSystem" : coordSystem(p * meter, perpendicularVector(d), d), "owner" : qNothing() });
+    const q = qCreatedBy(id, EntityType.BODY);
+    setProperty(context, { "entities" : q, "propertyType" : PropertyType.NAME, "value" : ref ~ "/" ~ pin });
+    setAttribute(context, { "entities" : q, "name" : "elecPin", "attribute" : ref ~ "/" ~ pin });
+}
+
+/** Field side of the ride control system (called by Ride Control Panels after the enclosures). */
+function rfBuild(context is Context, id is Id, definition is map, st is box)
+    {
+        var parts = new box([]);
+        const grey = color(0.75, 0.76, 0.78);
+        const dark = color(0.18, 0.18, 0.2);
+        const kuka = color(0.95, 0.42, 0.05);
+        const yel = color(0.98, 0.80, 0.05);
+        const galv = color(0.66, 0.68, 0.70);
+        st[] = "covered floor cable trench (galvanized l";
+        // ---- covered floor cable trench (galvanized liner 300 x 150, 6 mm checker plate covers) ----
+        var liner = [];
+        var covers = [];
+        var k = 0;
+        for (var s in RC_TRENCH)
+        {
+            const a = vector(s[0][0], s[0][1], 0);
+            const b = vector(s[1][0], s[1][1], 0);
+            const ux = abs(b[0] - a[0]) > abs(b[1] - a[1]);
+            const lo = vector(min(a[0], b[0]) - (ux ? 0.15 : 0.15), min(a[1], b[1]) - 0.15, 0);
+            const hi = vector(max(a[0], b[0]) + 0.15, max(a[1], b[1]) + 0.15, 0);
+            fCuboid(context, id + ("tf" ~ k), { "corner1" : vector(lo[0], lo[1], -0.155) * meter, "corner2" : vector(hi[0], hi[1], -0.15) * meter });
+            liner = append(liner, qCreatedBy(id + ("tf" ~ k), EntityType.BODY));
+            for (var side in [0, 1])
+            {
+                const sid = id + ("tw" ~ k ~ "_" ~ side);
+                if (ux)
+                    fCuboid(context, sid, { "corner1" : vector(lo[0], side == 0 ? lo[1] - 0.005 : hi[1], -0.155) * meter, "corner2" : vector(hi[0], side == 0 ? lo[1] : hi[1] + 0.005, -0.006) * meter });
+                else
+                    fCuboid(context, sid, { "corner1" : vector(side == 0 ? lo[0] - 0.005 : hi[0], lo[1], -0.155) * meter, "corner2" : vector(side == 0 ? lo[0] : hi[0] + 0.005, hi[1], -0.006) * meter });
+                liner = append(liner, qCreatedBy(sid, EntityType.BODY));
+            }
+            if (definition.covers)
+            {
+                fCuboid(context, id + ("tc" ~ k), { "corner1" : vector(lo[0] - 0.005, lo[1] - 0.005, -0.006) * meter, "corner2" : vector(hi[0] + 0.005, hi[1] + 0.005, 0) * meter });
+                covers = append(covers, qCreatedBy(id + ("tc" ~ k), EntityType.BODY));
+            }
+            k += 1;
+        }
+        // trench walls cross each other at junctions: the liner is one welded part; the covers one part
+        try silent { opBoolean(context, id + "linerU", { "tools" : qUnion(liner), "operationType" : BooleanOperationType.UNION }); }
+        parts[] = append(parts[], [qUnion(evaluateQuery(context, qUnion(liner))), "Cable trench liner 300 x 150, galvanized 5 mm", galv]);
+        // RC400_ORIGIN: world origin (robot axis A1, finished floor) on the trench liner - the control system's assembly reference
+        opMateConnector(context, id + "mcOrigin", { "coordSystem" : coordSystem(vector(0, 0, 0) * meter, vector(1, 0, 0), vector(0, 0, 1)), "owner" : evaluateQuery(context, qUnion(liner))[0] });
+        setProperty(context, { "entities" : qCreatedBy(id + "mcOrigin", EntityType.BODY), "propertyType" : PropertyType.NAME, "value" : "RC400_ORIGIN" });
+        if (size(covers) > 0)
+        {
+            try silent { opBoolean(context, id + "coverU", { "tools" : qUnion(covers), "operationType" : BooleanOperationType.UNION }); }
+            parts[] = append(parts[], [qUnion(evaluateQuery(context, qContainsPoint(qAllModifiableSolidBodies(), vector(RC_TRENCH[0][0][0] + 0.2, RC_TRENCH[0][0][1], -0.003) * meter))), "Cable trench covers, 6 mm checker plate", dark]);
+        }
+        st[] = "A10 KUKA KR C5 (approx. envelope) with c";
+        const dW = RC_LAYOUT.dW;
+        const dC = RC_LAYOUT.dC;
+        // ---- A10 KUKA KR C5 (approx. envelope) with connector panel on the east side ----
+        const qk = rfBox(context, id + "krc", vector(-7.60 + dW, -4.50, 0.10), vector(-6.80 + dW, -4.00, 1.20), "A10 - KUKA KR C5 robot controller (envelope approx.)", kuka, parts);
+        rfBox(context, id + "krcFeet", vector(-7.58 + dW, -4.48, 0.0), vector(-6.82 + dW, -4.02, 0.10), "A10.1 - KR C5 base frame / feet", dark, parts);
+        rfBox(context, id + "krcDoor", vector(-7.56 + dW, -4.52, 0.16), vector(-6.84 + dW, -4.50, 1.16), "A10.2 - KR C5 front door", dark, parts);
+        rfBox(context, id + "krcPanel", vector(-6.80 + dW, -4.48, 0.14), vector(-6.78 + dW, -4.02, 0.70), "A10.3 - KR C5 connection panel", grey, parts);
+        rfBox(context, id + "krcX1", vector(-6.78 + dW, -4.40, 0.27), vector(-6.74 + dW, -4.32, 0.35), "A10 X1 - mains connector (Harting Han-Q 5/0)", dark, parts);
+        rfBox(context, id + "krcX11", vector(-6.78 + dW, -4.22, 0.27), vector(-6.74 + dW, -4.15, 0.35), "A10 X11 - external safety interface (Harting)", dark, parts);
+        rfBox(context, id + "krcX20", vector(-6.78 + dW, -4.30, 0.45), vector(-6.74 + dW, -4.18, 0.55), "A10 X20.1 / X20.4 - motor cable connectors", dark, parts);
+        rfBox(context, id + "krcX66", vector(-6.78 + dW, -4.12, 0.45), vector(-6.74 + dW, -4.08, 0.50), "A10 X66 - PROFINET (RJ45 M12)", color(0.1, 0.5, 0.2), parts);
+        rfBox(context, id + "pad", vector(-7.40 + dW, -4.56, 1.00), vector(-7.07 + dW, -4.50, 1.22), "A11 - KUKA smartPAD-2 teach pendant", dark, parts);
+        setAttribute(context, { "entities" : qk, "name" : "elecRef", "attribute" : "A10" });
+        st[] = "gate interlock connection boxes (fence";
+        // ---- B1 / B2: connection boxes on the fence gate latch posts (gate leaves + RC-533 switches are in RC-500) ----
+        for (var g in RC_LAYOUT.gates)
+        {
+            const sd = g[3];
+            const yb = g[2] + sd * 0.032;
+            const qg = rfBox(context, id + ("gbox" ~ g[0]), vector(g[1] - 0.04, min(yb, yb + sd * 0.05), 0.80), vector(g[1] + 0.04, max(yb, yb + sd * 0.05), 0.95),
+                             g[0] ~ " - Gate interlock M12 connection box IP67 on the fence latch post", yel, parts);
+            setAttribute(context, { "entities" : qg, "name" : "elecRef", "attribute" : g[0] });
+        }
+        st[] = "XR robot base junction box on the pedest";
+        // ---- XR robot base junction box on the pedestal column (rear) ----
+        const qx = rfBox(context, id + "xr", vector(-0.475, -0.15, 0.50), vector(-0.356, 0.15, 0.70), "XR - Robot base junction box IP66 300 x 200 x 120 (16 terminals)", grey, parts);
+        setAttribute(context, { "entities" : qx, "name" : "elecRef", "attribute" : "XR" });
+        rfCyl(context, id + "xrDress", vector(-0.42, 0.10, 0.70), vector(-0.42, 0.10, 1.10), 0.018, "XR.1 - Conduit to KUKA dress pack (A1 / A3 energy supply)", dark, parts);
+        st[] = "SITE supply disconnect on the control ro";
+        // ---- SITE supply disconnect on the control room wall ----
+        const qs = rfBox(context, id + "site", vector(-8.20 + dW, -4.70, 0.80), vector(-7.80 + dW, -4.50, 1.30), "SITE - Site supply disconnect 480 VAC 60 A (by others)", grey, parts);
+        rfBox(context, id + "siteH", vector(-7.80 + dW, -4.62, 1.02), vector(-7.76 + dW, -4.58, 1.12), "SITE.1 - Disconnect handle", color(0.8, 0.1, 0.1), parts);
+        rfBox(context, id + "wall", vector(-8.70 + dW, -4.70 + 0.2, 0.0), vector(-8.65 + dW, -2.0, 2.6), "Control room wall (reference)", color(0.9, 0.9, 0.88), parts);
+        setAttribute(context, { "entities" : qs, "name" : "elecRef", "attribute" : "SITE" });
+        st[] = "console pedestal + HMI, E-stop posts ---";
+        // ---- console pedestal + HMI, E-stop posts ----
+        rfBox(context, id + "conPed", vector(-5.78 + dC, 2.90, 0.0), vector(-5.58 + dC, 3.20, 0.92), "A30.1 - Console pedestal, fabricated 2 mm sheet steel", grey, parts);
+        rfBox(context, id + "conBase", vector(-5.90 + dC, 2.75, 0.0), vector(-5.46 + dC, 3.35, 0.012), "A30.2 - Console pedestal base plate", grey, parts);
+        rfBox(context, id + "hmiArm", vector(-5.70 + dC, 2.60, 0.92), vector(-5.66 + dC, 2.64, 1.40), "A31.1 - HMI pole 40 x 40", grey, parts);
+        rfBox(context, id + "hmi", vector(-5.80 + dC, 2.42, 1.30), vector(-5.74 + dC, 2.82, 1.60), "A31 - HMI 15 in touch panel, PROFINET", dark, parts);
+        for (var e in RC_LAYOUT.es)
+        {
+            rfBox(context, id + ("post" ~ e[0]), vector(e[1] - 0.04, e[2] - 0.04, 0.0), vector(e[1] + 0.04, e[2] + 0.04, 1.25), e[0] ~ ".1 - E-stop station post 80 x 80 x 4 RHS", yel, parts);
+            rfBox(context, id + ("postBp" ~ e[0]), vector(e[1] - 0.10, e[2] - 0.10, 0.0), vector(e[1] + 0.10, e[2] + 0.10, 0.012), e[0] ~ ".2 - Post base plate 200 x 200 x 12, 4 x M12 anchors", yel, parts);
+        }
+        st[] = "field pins (elecPin) ----";
+        // ---- field pins (elecPin) ----
+        var pk = 0;
+        for (var ref in keys(RC_FIELDDEV))
+        {
+            const dv = RC_FIELDDEV[ref];
+            for (var pin in keys(dv.pins))
+            {
+                rfPin(context, id + ("pin" ~ pk), ref, pin, dv.pins[pin]);
+                pk += 1;
+            }
+        }
+        st[] = "own sweeps: PROFINET and KUKA motor / da";
+        // ---- own sweeps: PROFINET and KUKA motor / data cables (no routing conductors) ----
+        var lens = {};
+        for (var c in RC_OWN_CABLES)
+        {
+            var pts = [];
+            for (var p in c[1])
+                pts = append(pts, vector(p[0], p[1], p[2]) * 1000);
+            var okc = false;
+            try silent
+            {
+                lens[c[0]] = rfSweep(context, id + ("own" ~ c[0]), pts, c[2], c[0] ~ " - " ~ c[3], c[4] == "green" ? color(0.1, 0.55, 0.2) : dark, parts);
+                okc = true;
+            }
+            if (!okc)
+                lens[c[0]] = "FAILED";
+        }
+        for (var p in parts[])
+        {
+            try silent
+            {
+                setProperty(context, { "entities" : p[0], "propertyType" : PropertyType.NAME, "value" : p[1] });
+                setProperty(context, { "entities" : p[0], "propertyType" : PropertyType.APPEARANCE, "value" : p[2] });
+            }
+        }
+        setVariable(context, "rcField", { "pins" : pk, "own" : lens });
+        reportFeatureInfo(context, id, size(parts[]) ~ " field parts, " ~ pk ~ " field pins");
+    }

@@ -1,0 +1,134 @@
+{
+ "hold": {
+  "err_deg": [
+   0.0,
+   0.778,
+   1.165,
+   0.0,
+   1.123,
+   0.0
+  ],
+  "torque_kNm": [
+   -0.0,
+   -13.19,
+   -9.79,
+   -0.0,
+   -2.99,
+   -0.0
+  ]
+ },
+ "sweep": {
+  "J1": {
+   "range_deg": [
+    -180.0,
+    180.0
+   ],
+   "limit_deg": [
+    -180,
+    180
+   ],
+   "peak_torque_kNm": 2.59,
+   "cap_kNm": 85.04,
+   "saturated_pct": 0.0
+  },
+  "J2": {
+   "range_deg": [
+    -75.1,
+    105.0
+   ],
+   "limit_deg": [
+    -75.0,
+    105.00000000000001
+   ],
+   "peak_torque_kNm": 19.32,
+   "cap_kNm": 80.99,
+   "saturated_pct": 0.0
+  },
+  "J3": {
+   "range_deg": [
+    -150.0,
+    120.0
+   ],
+   "limit_deg": [
+    -150.0,
+    119.99999999999999
+   ],
+   "peak_torque_kNm": 12.49,
+   "cap_kNm": 40.11,
+   "saturated_pct": 0.0
+  },
+  "J4": {
+   "range_deg": [
+    -180.0,
+    180.0
+   ],
+   "limit_deg": [
+    -180,
+    180
+   ],
+   "peak_torque_kNm": 0.3,
+   "cap_kNm": 12.69,
+   "saturated_pct": 0.0
+  },
+  "J5": {
+   "range_deg": [
+    -125.1,
+    124.3
+   ],
+   "limit_deg": [
+    -125.00000000000001,
+    125.00000000000001
+   ],
+   "peak_torque_kNm": 3.6,
+   "cap_kNm": 12.69,
+   "saturated_pct": 0.0
+  },
+  "J6": {
+   "range_deg": [
+    -180.1,
+    180.0
+   ],
+   "limit_deg": [
+    -180,
+    180
+   ],
+   "peak_torque_kNm": 0.26,
+   "cap_kNm": 1.72,
+   "saturated_pct": 0.0
+  }
+ },
+ "ride": {
+  "duration_s": 28.0,
+  "peak_net_g": 1.7,
+  "max_eyes_down_g": 1.64,
+  "max_lift_g": 1.0,
+  "longest_lift_over_0p7g_s": 10.34,
+  "max_lateral_g": 0.99,
+  "max_fore_aft_g": 0.82,
+  "peak_torque_kNm": [
+   5.44,
+   24.23,
+   15.74,
+   0.87,
+   5.04,
+   0.17
+  ],
+  "cap_kNm": [
+   85.04,
+   80.99,
+   40.11,
+   12.69,
+   12.69,
+   1.72
+  ],
+  "saturated_pct": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "spec_peak_g": 2.0
+ }
+}

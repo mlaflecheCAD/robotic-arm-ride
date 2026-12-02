@@ -1,0 +1,248 @@
+{
+ "LIB": {
+  "DISC_3P_63A": {
+   "desc": "Rotary disconnect 3P 63 A, door-interlocked, lockable",
+   "w": 90,
+   "h": 100,
+   "d": 90,
+   "heat": 4.0,
+   "mount": "DIN",
+   "top": [
+    "L1",
+    "L2",
+    "L3"
+   ],
+   "bottom": [
+    "T1",
+    "T2",
+    "T3"
+   ]
+  },
+  "CB_3P_32A": {
+   "desc": "Circuit breaker 3P 32 A, curve C, 10 kA",
+   "w": 54,
+   "h": 85,
+   "d": 75,
+   "heat": 6.0,
+   "mount": "DIN",
+   "top": [
+    "1",
+    "3",
+    "5"
+   ],
+   "bottom": [
+    "2",
+    "4",
+    "6"
+   ]
+  },
+  "CB_3P_10A": {
+   "desc": "Circuit breaker 3P 10 A, curve C",
+   "w": 54,
+   "h": 85,
+   "d": 75,
+   "heat": 3.0,
+   "mount": "DIN",
+   "top": [
+    "1",
+    "3",
+    "5"
+   ],
+   "bottom": [
+    "2",
+    "4",
+    "6"
+   ]
+  },
+  "CONT_40A_24VDC": {
+   "desc": "Safety contactor 40 A AC-3, 24 VDC coil, mirror NC aux",
+   "w": 55,
+   "h": 110,
+   "d": 115,
+   "heat": 5.0,
+   "mount": "DIN",
+   "top": [
+    "A1",
+    "1L1",
+    "3L2",
+    "5L3",
+    "13",
+    "21"
+   ],
+   "bottom": [
+    "A2",
+    "2T1",
+    "4T2",
+    "6T3",
+    "14",
+    "22"
+   ]
+  },
+  "PSU_24V_20A": {
+   "desc": "Power supply 3x480 VAC / 24 VDC 20 A, DC OK relay",
+   "w": 85,
+   "h": 125,
+   "d": 125,
+   "heat": 45.0,
+   "mount": "DIN",
+   "top": [
+    "L1",
+    "L2",
+    "L3",
+    "PE"
+   ],
+   "bottom": [
+    "V+1",
+    "V+2",
+    "V+3",
+    "0V1",
+    "0V2",
+    "0V3",
+    "13",
+    "14"
+   ]
+  },
+  "FCPU": {
+   "desc": "Safety PLC F-CPU, PROFINET IO controller, PROFIsafe, SIL 3 / PL e",
+   "w": 110,
+   "h": 147,
+   "d": 129,
+   "heat": 10.0,
+   "mount": "DIN",
+   "top": [
+    "L+",
+    "M",
+    "PE"
+   ],
+   "bottom": []
+  },
+  "FDI_16": {
+   "desc": "F-DI 16 x 24 VDC, 4 test pulse sources, PL e",
+   "w": 35,
+   "h": 147,
+   "d": 129,
+   "heat": 3.5,
+   "mount": "DIN",
+   "top": [
+    "L+",
+    "M",
+    "VS1",
+    "VS2",
+    "DI0",
+    "DI1",
+    "DI2",
+    "DI3",
+    "DI4",
+    "DI5",
+    "DI6",
+    "DI7"
+   ],
+   "bottom": [
+    "VS3",
+    "VS4",
+    "DI8",
+    "DI9",
+    "DI10",
+    "DI11",
+    "DI12",
+    "DI13",
+    "DI14",
+    "DI15"
+   ]
+  },
+  "FDQ_8": {
+   "desc": "F-DQ 8 x 24 VDC 2 A, PM switching, PL e",
+   "w": 35,
+   "h": 147,
+   "d": 129,
+   "heat": 4.0,
+   "mount": "DIN",
+   "top": [
+    "L+",
+    "M",
+    "DQ0",
+    "DQ1",
+    "DQ2",
+    "DQ3"
+   ],
+   "bottom": [
+    "DQ4",
+    "DQ5",
+    "DQ6",
+    "DQ7",
+    "M1",
+    "M2"
+   ]
+  },
+  "DIDQ_16": {
+   "desc": "DI 8 / DQ 8 x 24 VDC standard I/O",
+   "w": 35,
+   "h": 147,
+   "d": 129,
+   "heat": 3.0,
+   "mount": "DIN",
+   "top": [
+    "L+",
+    "M",
+    "DI0",
+    "DI1",
+    "DI2",
+    "DI3",
+    "DI4",
+    "DI5",
+    "DI6",
+    "DI7"
+   ],
+   "bottom": [
+    "DQ0",
+    "DQ1",
+    "DQ2",
+    "DQ3",
+    "DQ4",
+    "DQ5",
+    "DQ6",
+    "DQ7"
+   ]
+  },
+  "ETH_SWITCH_8": {
+   "desc": "PROFINET managed switch 8 x RJ45, 24 VDC",
+   "w": 60,
+   "h": 125,
+   "d": 105,
+   "heat": 6.0,
+   "mount": "DIN",
+   "top": [
+    "L+",
+    "M",
+    "PE"
+   ],
+   "bottom": []
+  },
+  "TB_10": {
+   "desc": "Feed-through terminal 10 mm2 (per position)",
+   "w": 10.2,
+   "h": 60,
+   "d": 50,
+   "heat": 0.1,
+   "mount": "DIN",
+   "top": [],
+   "bottom": []
+  },
+  "KEY_2POS": {
+   "desc": "Key selector 22 mm, 2 position maintained, 1NO+1NC",
+   "w": 30,
+   "h": 30,
+   "d": 55,
+   "heat": 0.0,
+   "mount": "DOOR",
+   "top": [
+    "13",
+    "21"
+   ],
+   "bottom": [
+    "14",
+    "22"
+   ]
+  }
+ }
+}

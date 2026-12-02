@@ -1,0 +1,567 @@
+{
+ "did": "fdb55a122da594a648094528",
+ "wid": "7a0045c4fa1c9b73bff65e36",
+ "ps": "7ba136e5657f8e3daeb64e14",
+ "fs": "d278a1a6be086d827db1e495",
+ "specFid": "FEfEMeURB23RcnT_0",
+ "v01": "a2b574715a7f2e8fc48c6a68",
+ "armFid": "F4m76I4eBdrgjj3_0",
+ "probePS": "92d8df598b157c9e9173011d",
+ "probeFS": "d47a114543daf8f788adb026",
+ "seatFid": "F9m6JQAc0Yg1mnW_1",
+ "mountFid": "FWc6E8XCbxx6NQ0_2",
+ "asm": "557e74984a056ffaa678df73",
+ "mates": {
+  "Mount_Base": "M/5X7uJYvwrc0WKuR",
+  "J1": "Mn4Ts5AIR84lwLQHo",
+  "J2": "M4vv18bc/U/OqGmnm",
+  "J3": "MfEj2K3BGognl97g2",
+  "J4": "MSyIwhX5qX/rmt2Xm",
+  "J5": "MfNbBkhzdOmWE/G9u",
+  "J6": "MguJG5ZegVHKhf2cJ",
+  "EE_Mount": "MBZx44bLtVFSQPdh4",
+  "EE_Group": "Mm+ArHp4q+2w6oTud"
+ },
+ "v04": "f01c491064ff6a6e9df4e1da",
+ "blobs": {
+  "6-Axis Robotic Arm Ride Simulation Report.pdf": "0cb8a0552aa26c717feb0120",
+  "Ride program (MuJoCo).mp4": "e30ca08f906f62e36215692d",
+  "Ride program (Isaac Sim).mp4": "daed2e65787c75094b063fa0",
+  "6-Axis Robotic Arm Ride dummy g-forces.png": "86816c5e37e0edf69f673e2f",
+  "6-Axis Robotic Arm Ride cycle - noon (Isaac Sim).mp4": "1bbe68ab96f0d9c698068e0d",
+  "6-Axis Robotic Arm Ride cycle - golden hour (Isaac Sim).mp4": "a029074baee7fd33571ff6eb",
+  "6-Axis Robotic Arm Ride cycle - vertical 9x16 (Isaac Sim).mp4": "0ab42d960021a21ebebf35f8",
+  "6-Axis Robotic Arm Ride rider POV (Isaac Sim).mp4": "3802281305829c2999129332",
+  "6-Axis Robotic Arm Ride inversion 4x slow motion (Isaac Sim).mp4": "07281e0da99cf73a6a0b8f0d",
+  "Isaac Sim package.zip": "a359b19fe1801a00350399b4",
+  "MuJoCo package.zip": "a3aac5ba27453e0fb84977e0",
+  "RC-SIM SimReady run report (Isaac Sim on Brev).md": "bb1d7bb1e4eb5052ff5fabb0",
+  "RC-SIM SimReady run package.zip": "0d3f235ebef2e23cc0087519",
+  "6-Axis Robotic Arm Ride - SimReady run at sunset (Isaac Sim).mp4": "9e0b88ed6c7827c53c3e098b",
+  "6-Axis Robotic Arm Ride - Onshape to Isaac Sim (20 s social).mp4": "29a342035c34a261b89725af",
+  "6-Axis Robotic Arm Ride - agentic design to Isaac Sim at sunset (16x9).mp4": "5039a70c6feaf54a1796317c"
+ },
+ "kuka": {
+  "KR600_R2830": "38180a2a9e5facb899a116fb",
+  "Spez_KR_600_FORTEC_en.pdf": "17bc8baf9f6b241ad61a73b8"
+ },
+ "fs2": "f3b682e007d16d4836ae3520",
+ "kukaFid": "FBeVpgYz8xl74r0_218",
+ "kukaAsm": "f573cb387250dc2bfc454471",
+ "kukaMates": {
+  "J1": "MyvDTHyp5SR5nRd6X",
+  "J2": "MIBYAqEDCXAvjAL1a",
+  "J3": "MWoQG8cLVjPDtfvvK",
+  "J4": "M/pUA3MEwXQ0mMA/C",
+  "J5": "Moqd5oIEUjVSos+xa",
+  "J6": "M44GnRbmb+WEHZJtu"
+ },
+ "gondolaPs": "d2d27423110b288a95d8be42",
+ "zzAsm": "d5f8d4bfd2f6ac6108834e1c",
+ "kukaLinkAsm": {
+  "0": "275ee4cc46b1ceeb167f4f12",
+  "1": "14bf685b7f2cf48b7d53ac76",
+  "2": "96bdfdfbe60f201540aeef45",
+  "3": "68607ea9cf8d658bf2c526d1",
+  "4": "1cb3d3018d3db96dbfb95c12",
+  "5": "e98a9003d8da1b1dc912e351",
+  "6": "ae784b75dba78d40f95a4020"
+ },
+ "kukaMains": {
+  "0": "KFHB",
+  "1": "JFn",
+  "2": "KFjC",
+  "3": "KFvC",
+  "4": "JFr",
+  "5": "JFz",
+  "6": "JFv"
+ },
+ "kukaPaths": {
+  "0": [
+   "MmTBzurz3twISOl9X",
+   "Mfpf1ZyELH1u7LkM8"
+  ],
+  "1": [
+   "MU0pJ5BiAtJ8nDRRK",
+   "MrrryIdgzD4XXDC7D"
+  ],
+  "2": [
+   "MxrjQx8I5Ddp3nDNb",
+   "McgttGR51B2hXZ6oo"
+  ],
+  "3": [
+   "Mln48LuL9W2Iw2bZc",
+   "ME0s4FoWPP+LpP37a"
+  ],
+  "4": [
+   "MVbVpK5Kko5LTHKDd",
+   "M4FQDJNnT4bPDXlj9"
+  ],
+  "5": [
+   "M+OvA9BKmcAPFyOwc",
+   "McxKUgbq0h7jv0D04"
+  ],
+  "6": [
+   "MBDu9vCg9ba78jxAZ",
+   "MT07A/1ffc0rteYY4"
+  ]
+ },
+ "gondolaFid": "FbU0odaXILQxcBB_0",
+ "pedestalPs": "cb9421b9b04f621bc00e9d9b",
+ "pedestalFid": "FgQD6fQNFsIDzeb_0",
+ "controlsPs": "ff74968e4269aabf4f499e25",
+ "controlsFid": "FbIsLlEQpsrr6ej_0",
+ "rideAsm": "433c839c9817916f417421d0",
+ "rideMates": {
+  "base": "MEZ3SiLoHRVnJIU5l",
+  "J1": "MAew/nhHfVGWlVjfM",
+  "J2": "Mo6oI74XI9EjsJ4dj",
+  "J3": "MqQwvhS+QeGSvYJMB",
+  "J4": "M0uVn1JhiaTLZFHBc",
+  "J5": "M/j4QsTiWX6c9CuuG",
+  "J6": "MSyok/upMofkwQrv1",
+  "group": "MTZrRK5zdnAWQ6sxf",
+  "EE": "MYs414XRwhG5x9cm3"
+ },
+ "ridePaths": {
+  "0": [
+   "M4bLXDz68QuGYf829",
+   "Mfpf1ZyELH1u7LkM8"
+  ],
+  "1": [
+   "MdHgxapoHZ+N8TRrp",
+   "MrrryIdgzD4XXDC7D"
+  ],
+  "2": [
+   "MZMI2iBnWHWg7580i",
+   "McgttGR51B2hXZ6oo"
+  ],
+  "3": [
+   "MXeopqpurCZV8eCjZ",
+   "ME0s4FoWPP+LpP37a"
+  ],
+  "4": [
+   "MV8VpFZ9yRcu9/zCS",
+   "M4FQDJNnT4bPDXlj9"
+  ],
+  "5": [
+   "M5fjE9mXET/Qzmpmu",
+   "McxKUgbq0h7jv0D04"
+  ],
+  "6": [
+   "MdV3CKeYm36dOO+OR",
+   "MT07A/1ffc0rteYY4"
+  ]
+ },
+ "ridePed": {
+  "Pedestal - Base gusset 1": "MYW03Ew+yK/Wq3BuT",
+  "Pedestal - Base gusset 2": "ME45EdEhmWexRy4SN",
+  "Pedestal - Base gusset 3": "MnbqFDMMmJyXmmdyq",
+  "Pedestal - Base gusset 4": "MXE1X+DCasUUhmrou",
+  "Pedestal - Base gusset 5": "MylDk+MkqEtxVpTnH",
+  "Pedestal - Base gusset 6": "M5/XZvXBMAXXOdeSw",
+  "Pedestal - Base gusset 7": "M7ycX+YpIHOO1mYeJ",
+  "Pedestal - Base gusset 8": "Mm/2dAZ0weqKB/AhT",
+  "Pedestal - Base plate": "MRUdVbQOMpIkZ1Sek",
+  "Pedestal - Column CHS 711 x 16": "MrJ1mOaPQlMqerYgM",
+  "Pedestal - Top gusset 1": "MGoVfJ//95NSrLKcN",
+  "Pedestal - Top gusset 2": "MuUPQacjI1YfvOQ/m",
+  "Pedestal - Top gusset 3": "MToFVUfOn8oHkCiVE",
+  "Pedestal - Top gusset 4": "MAc7zOlG+JRmen70D",
+  "Pedestal - Top gusset 5": "MK94DCAi1eVP8WbA4",
+  "Pedestal - Top gusset 6": "MSBlBTtEvPZHv+CP3",
+  "Pedestal - Top gusset 7": "MQFO0shwn/J1iy3aD",
+  "Pedestal - Top gusset 8": "M2dbeLhmjnrWI+gCy",
+  "Pedestal - Top plate (KUKA machine frame mounting)": "Mbn78Sy9C7K+/NWl3"
+ },
+ "rideGon": {
+  "Gondola - Adapter flange ISO 9409-1-200-11-M12 / 8 x M16": "Mb5FjspY66X+rUPWz",
+  "Gondola - Backbone bottom rail RHS": "MRCFG79+sP5a7PxCJ",
+  "Gondola - Backbone center post lower RHS": "MdjREFs24vZj5mRDG",
+  "Gondola - Backbone center post upper RHS": "MSLjuqy4H0uR8b4Rd",
+  "Gondola - Backbone cross member RHS": "MacLHQFO9q5xBMYqG",
+  "Gondola - Backbone left post RHS": "MTTb8UqBkkkkLK0A5",
+  "Gondola - Backbone right post RHS": "MnriH3F2Xa3hJXmjK",
+  "Gondola - Backbone top rail RHS": "MJYeVr2UhSWppP1Uq",
+  "Gondola - Capsule shell (FRP, themed)": "MTyG5wPyQZyY/RRX/",
+  "Gondola - Footrest bent CHS": "MTlYE+JT/Vs0V4McQ",
+  "Gondola - Hub plate (8 x M16 to adapter)": "M/5uqRkabPuruxXMO",
+  "Gondola - Knee gusset 1": "MKfkAjutJLfxFZV2Q",
+  "Gondola - Knee gusset 2": "MhrFrCkQdMCsnrgnj",
+  "Gondola - Knee gusset 3": "MAQLwOPVOCMwhPs+k",
+  "Gondola - Over-shoulder restraint 1 bent CHS": "MLGdzXXzF+5LpdE7f",
+  "Gondola - Over-shoulder restraint 2 bent CHS": "MKoruNL52dkOQJFhH",
+  "Gondola - Seat platform back rail SHS": "MbtNH+X10Wm/NB6ji",
+  "Gondola - Seat platform center rail SHS": "MSS/VK/0+kblavayG",
+  "Gondola - Seat platform front rail SHS": "MdNyJXaSGDIq4XjFS",
+  "Gondola - Seat platform left rail SHS": "MYx9vgebolfjcc3tM",
+  "Gondola - Seat platform right rail SHS": "ML182TH0hQH/MqWek",
+  "Gondola - Seat shell 1 (FRP)": "MQMYo1TIzNkuJKH7K",
+  "Gondola - Seat shell 2 (FRP)": "MwF0D/QyalS9fgKr2"
+ },
+ "schematicTab": "c2c6ea6530d8e9c3aa8e0725",
+ "v06": "a284cb25492965361e4577f3",
+ "elec": {
+  "libFs": "cdc9575d5a503a906553fefd",
+  "panelsFs": "d1d6758cfab2b983cdfd0d6a",
+  "ps": "981b18d76e71237c42fa879e",
+  "panelsFid": "F8Xusu3aRXbilZq_0",
+  "guidesFid": "FCBUqo63Wsxts2e_1",
+  "csvBlob": "2de3f4f8f9ef07c929bafeb9",
+  "routingDataFid": "F9DqEApf2pzwD7S_1",
+  "routingRefFid": "FdlpLxjvplYUh6D_2",
+  "route_CAB_F1": "FcLXjsbntFuuFN7_2",
+  "route_CAB_F2": "FsRv3MYNtvVj17X_3",
+  "route_CAB_KM1": "FBVrxXbABNcd23n_3",
+  "route_CAB_KM2": "FMSNlz6cye2VYmp_3",
+  "route_CAB_X1": "F7T1awdZP0QvAHc_3",
+  "route_CAB_G1": "FuSI98kVc7Y1GmB_3",
+  "route_CAB_PE": "FeQT0c59qENUsAk_3",
+  "route_CAB_F10": "FmyR1mgbOMrsu3C_3",
+  "route_CAB_F11": "FIOMCSLy2YfujVE_3",
+  "route_CAB_F12": "FRVH45rNJJYyS7D_3",
+  "route_CAB_F13": "FfbGI5M9xc7ntIy_3",
+  "route_CAB_X3": "F3elcHmN6VwgRVg_3",
+  "route_CAB_K1": "FT9vLZ6R2Fl62mr_3",
+  "route_CAB_K2": "FsxN64zJAmlQc1m_3",
+  "route_CAB_K3": "F3h01govOzu3e1W_3",
+  "route_CAB_K4": "FoEKRAa1uwPzryo_3",
+  "route_CAB_K5": "FIjwsTlQIYM4VyW_3",
+  "route_CAB_X10": "F4VYzuVuyTCqGRk_3",
+  "route_CAB_K10": "FfnVQirsIXyvKt0_3",
+  "route_CAB_H10": "Fo31lHdEkDg1vc3_3",
+  "route_CAB_H11": "FRj6Hrs6yygEPuI_3",
+  "route_CAB_S20": "F8kPzRND3cmqnev_3",
+  "route_CAB_X4": "F41eMekYzzvxnKn_3",
+  "route_CAB_X5": "FYUTtWRF0Tj7O6f_3",
+  "route_CON_S0": "FWKHvlRLANcaeQv_3",
+  "route_CON_S1": "FoJ9q2WYIIglFXj_4",
+  "route_CON_S2": "FqXqCPrXyMjG867_4",
+  "route_CON_S3": "FnJStyuFZxuWmO1_4",
+  "route_CON_S5": "Fn3JwQbWEmIfF2Q_4",
+  "route_CON_S4": "FO0r1C6PggngVFe_4",
+  "route_CON_S6": "FkH1xYDPZd3PFX2_4",
+  "route_CON_H31": "F6MAcaGbvhee0Fn_4",
+  "route_CON_H32": "FT70g7J5GM1qdNH_4",
+  "route_CON_H33": "Fp3Sl0pYrKC1mb9_4",
+  "route_CON_PE31": "FhnKwnlfKG3bfMq_4",
+  "route_ES1_S11": "FG01UFmrg4zL9kq_4",
+  "route_ES2_S12": "FJzPcqg3VbjJLD6_5",
+  "croute_W01": "FMy7UFwWYUABLKU_6",
+  "croute_W02": "FC3GLgoRAgjLPcD_6",
+  "croute_W03": "FcMCUUSQWUCxyCM_6",
+  "croute_W05": "FqiMSBw7XpvK7pf_6",
+  "croute_W06": "FKuoq1BE7ILKn6o_7",
+  "croute_W07": "FLj6RfmASRbs00F_8",
+  "croute_W08": "FXHvavqiCxVy7IZ_9",
+  "croute_W09": "FfyQWVUnG9gpNbt_9",
+  "asm": "6bcbb133326b4332dad135d7",
+  "pkgTab": "5c7a6328ab44c5e0adcd6ece",
+  "modelTab": "c7b4763565fe1dabf2f48e10",
+  "exportFid": "F6t1vfZBQ6oML17_9"
+ },
+ "v07": "025e8711b31d9114f36e67ab",
+ "rideAsmOld": "312c3eede4e412fa3c3bdee9",
+ "program": {
+  "pdf": "fb22f4717e17418594d694f3",
+  "src": "044033c79aa92b7f57adbffd"
+ },
+ "v08": "814707955d81f39df4054c90",
+ "mfg": {
+  "RC-000": "433c839c9817916f417421d0",
+  "RC-100": "6b57204ffd883a35e5d2f7cf",
+  "RC-200": "f573cb387250dc2bfc454471",
+  "RC-300": "28f777723435983ff1bf3186",
+  "RC-310": "d486bc27c46efd511573dcbf",
+  "RC-330": "bc011a78e361a372fce98cea",
+  "RC-340": "43a708ee7d66b4682a2989da",
+  "RC-400": "9249577869969009cf1e7b21",
+  "RC-410": "816fc9197163f44cd660a408",
+  "RC-420": "69fe908aa46e6bca0f1785e3",
+  "RC-430": "6321ea9b38bef45a8c1bcd1c",
+  "RC-431": "1e0dbf1c97680172349a74ef",
+  "RC-440": "d70f59f492b83a41230be719",
+  "RC-450": "07695c8a32f4a1a1d9db2fb8",
+  "RC-460": "dec7a895693f8444b33a4460",
+  "RC-470": "4489f7bea2ffb4dd90bf4e01",
+  "RC-480": "2d989056a6eb064e948bd14c",
+  "RC-490": "1c01434c5231c264b6145a1a"
+ },
+ "foundationPs": "d77fbf9bb78a23265d68f1e8",
+ "foundationFid": "FfyrIwNOb2VfWDJ_0",
+ "v09": "61154a7dba9d936f627cead5",
+ "fenceFs": "1bc9145bdce4f6874bc842dd",
+ "fencePs": "ea15e482ca0372d4fba22f5d",
+ "fenceFid": "FuTdHP7WJOlwMj4_0",
+ "fenceAsm": "93aaf28c118e5aa2125c7b96",
+ "fenceMate": "MpxEsuwif8lgBHQ0e",
+ "v10": "b64c06c6a3bd93f883d0d0c8",
+ "v11": "0eb32a59348210fae720b7e4",
+ "seatPs": "d40fb1e26bf56e48139a5622",
+ "seatFs": "39856cb62f2a605634ec2f40",
+ "seatFids": {
+  "1": "FoISJSGn9mqKLVX_0",
+  "2": "FDDCulyQGcnsqlw_0"
+ },
+ "rc330subs": {
+  "1SEAT": "4f3d675959c565988998f3c9",
+  "1RESTRAINT": "6d5b3613685527623c0bcc90",
+  "1LOCK1": "f68238167bb5bfd2229b8b20",
+  "1LOCK2": "f213027f562140d29c8ded49",
+  "1": "3f2927261634cfdcddffff42",
+  "2SEAT": "07598bf879520b67e9af681c",
+  "2RESTRAINT": "d6fbe9684f5dca3f41194980",
+  "2LOCK1": "4e951471c807543efc6065ac",
+  "2LOCK2": "c9faa324b486ea60109eb792",
+  "2": "a97e07ce946558932a1e97cd"
+ },
+ "v12": "af73a792120eb57f7da762d8",
+ "fitFids": {
+  "1": "FhD1bG68bChyxAB_1",
+  "2": "FDh5Etdso9ammml_1"
+ },
+ "tableFs": {
+  "robotic_arm_ride": "883340d2fef0ee1ef98eda5a",
+  "fabricated": "e52f9efad934bc9c2d744b29",
+  "fence": "7df331b118e95dcf6e69c53a",
+  "seat": "7b4d5476e6a0bdbaf4571601"
+ },
+ "probeTblFs": "3d9d2e8f94c8f99ca2fa70ae",
+ "v13": "11751eb034352ea64959e08a",
+ "notesArchive": "b9ab7de22e1a7852da30685c",
+ "v14": "7c26a4c72aa5844b04a85c84",
+ "v15": "644ba906fc791d3e79e577d0",
+ "routing_mv": {
+  "9a021cc1e637d49eb23c150b": "2b53c509fbeb1f543e71d6ea",
+  "3136bf2febdd19bbe62af14f": "dda84708c7abadda767a7e33",
+  "fcff73cb187336fe78347412": "da8ded0b5ed094e05026fea9",
+  "3d0413c78f695d4e62687c0e": "fdfedf36516442455a449e6e",
+  "0405c04c00be8744a693c646": "56ae167c65f53ff5e458929e",
+  "992e0c0262ec9ce125de2ab8": "b7d37adf21e2b62270deba44",
+  "773f4fda2d429715c37ed986": "35ddbf86706c4bda1d6d3109",
+  "44d80228858108fedf53e44c": "1e675def35c4cf7fd6a865b3",
+  "24ff5e3d6abd476575847991": "6d0ddb34be460d797e574bc2",
+  "a04f31fa33bf222db7cccfde": "6240518f3fc88b36c6585a34",
+  "91cd6403569bd3e4f23f9699": "07369b4eabbb601857b57ec3",
+  "48740702adfc8d897c20c9be": "cb2eb0cbee891b9f92f73681",
+  "359e88767fef26be7fadfc60": "5824de147c38546a03566251",
+  "d23dd4382297414b9171da2a": "3a0c73b3d260d4f4531054a1",
+  "6d60f721b17438b3228fed6d": "91854adb5bcf23f9686bbb72",
+  "8b00d1a5b3e82545ad99f248": "c0bbca9230c22af88e709f62",
+  "3493d7f9f7db22bc9937d346": "d7eb3f332f4c2830b76ffbaf",
+  "ff10e486e64d9057ac2b6471": "e28f68c2747073a20917fbf6",
+  "6e5458d604a10d1a853d7f81": "4f1e053fe7ee9713c160d675",
+  "a7ce3869d822d7547cd782f8": "7d010643f4fb1e482d37e672",
+  "d5905af40569f5fdc14d1c1b": "972a644e5916667dd6a300dc",
+  "5a81570d5bab7b53cba5465e": "fc62e7b8dff7201c4d1963af",
+  "0e683b37143f976ae8e43a0a": "9c8dfa9b429a07463965a4b0",
+  "90442c40b60ae694e2729d1f": "8d6855c869d1f478eef69a91",
+  "a4b246adf2488506c9b89956": "a27e1ad8a947d8f5e1c8c8df",
+  "a9b2ae48588b1fa880114d49": "32c112c781e446216652feb9",
+  "3aebfc765bdc5ebc962725b8": "9f2c09e40bf9220595d1b1c0",
+  "bce69bcb3bcafd240d31f962": "c54e8fb7a0ebf313603d7691",
+  "9803a3c377c539cc7e9298dd": "c5f3431321cfdf2e35e71c4e",
+  "5cbf87bb1c3ccdf1966234ac": "5116036a4b566f6da2e37c9a",
+  "3b6658c92e683d2f4f76bec1": "cd40ba8c991219d4991aca12",
+  "cf402ad66db65157f7ff46b4": "155ee94092e8d97eec455f0c",
+  "fe020b6752d7c2ca196469c8": "48627db42188bee751d49415",
+  "d3987304968e633659e82d12": "8d74fd2df54f688eefa35472",
+  "af3be680979824ee83a0620b": "dfcb43d488d70e42348fc148",
+  "436969ffea5af9abac809231": "d121be2e52326dbfc2435d71",
+  "e239c2d01908999443155ddf": "b7e52c44427cd423f1cfe42a",
+  "090e12f636f03e3a406d6c4c": "8e6a9d98acec0d76f50235d6",
+  "af9e0f937200c61cc970aacc": "c5b41fec12752a2b09284120",
+  "52e331fea6625eb23425d6f5": "97849636a1749bb037d6f490",
+  "a0eb36d071883754a254d0a7": "b87f3fedf7194c4dfac475b2",
+  "f607e14543f526cf9dcfe888": "ceb50fa6d7d3886ba0341d71",
+  "f7abfcca09adec651a9e0380": "3adfab623798ad5cc1aad15d",
+  "1d42f4fa2c7ace2b47c984cd": "722d262680744be809fd52e2",
+  "4b896e4391bc623c62d4c8d9": "6c48026953ed269a2b0cf48a",
+  "c685b6e621ce5600bddd7a12": "9f60115022dd11fdbd00f739",
+  "37300ecd97fc0ac4b5ad8a03": "f629aa05ff7625f0732fdd0e",
+  "643761fc2c4423940bd7504a": "69a2b6278cc1bb18bbbe7762",
+  "249ef5b6842981207ee78def": "291ed40ebfee6f8517f3ed81",
+  "3697c2502662ba3e92e9f50c": "56321820aa0568bfa2e5d5f3",
+  "35da85a6e5cfd73249313ad4": "624855143d21d0d6bcd0d341",
+  "1029a5a0124badb179b67830": "96b7ae29fa56bffd93f2ac70",
+  "41e1a48f55afd58a46eec9e8": "da599dead58b886077130a84",
+  "92fe24982b8aff178b61ed2e": "717841a6bd1a3e8a780e3631",
+  "c4effcbc255f95293c0eca36": "65dc6c6ba71ac53768e01195",
+  "ef4a11d97985b57a72885bd3": "d4a7003d85ce2afbb364e954",
+  "caf76c2e7247b717112bbacd": "17ee32aa3042be7a72d81e67",
+  "319d0fa867cf05e80c5c4862": "6cfd7ba637435cc60bf835bd",
+  "459551eeff83271e7e378df4": "b508cf89032e3466574cf045",
+  "52eadd03dffdf93c0d34effe": "7d98074f47284847e0cc54b5",
+  "89b99ec4e5689aa5406cd83b": "48d5612433f54f127c1826a8",
+  "233ee533a8b272885ed5d1a3": "d48a1bb52f5f15ba0035e16a",
+  "41f349310ec8f680d08c52b9": "897153fc18608953978df059",
+  "f76045747622c73c6411874e": "3b9ac48b1ae7a8be3b87d03a",
+  "8e6602fdb683a41438c13f7f": "173892ea5ddc25cc01835889"
+ },
+ "sim": {
+  "fs": "315158992a419a4c46c2459c",
+  "ps": "5d13fdac324787eceb75e50d",
+  "old_fid": "FI7xCDbEoY8ALeV_0",
+  "fid_imp": "F1LUv9fRKOTsJHc_0",
+  "fid": "Fp0lVVk8PGojNV0_240",
+  "bodies": {
+   "RC-SIM L6": "Ri5D",
+   "RC-SIM L4": "Rg5D",
+   "RC-SIM L5": "Rh5D",
+   "RC-SIM L2": "Re5D",
+   "RC-SIM L3": "Rf5D",
+   "RC-SIM BAS": "Rc5D",
+   "RC-SIM L1": "Rd5D"
+  },
+  "asm": "37ae041be2166f06ce459455",
+  "inst": [
+   "M2B77Icx0sXtqCiu2",
+   "MAOG461DA+ORkWs/H",
+   "MjYQfGwkfNAnojh5a",
+   "MlthDLMRoKlI/UMqA",
+   "M93iLl1d0V/6DyixK",
+   "M5h7IDmsrFKJHxawc",
+   "MsMhgga/e2X7lwbjK"
+  ],
+  "mates": {
+   "J1 (A1)": "MNGcNIQ9toC8jI7ov",
+   "J2 (A2)": "MTJRtfzGo/BKCaQXR",
+   "J3 (A3)": "MaqEc9lNkQxCsTBBk",
+   "J4 (A4)": "MKRWPom2XdtxX7WEU",
+   "J5 (A5)": "MBtHF5hMEfwzqIEXu",
+   "J6 (A6)": "MInufg9uQUIgo8d9Y"
+  },
+  "verify": [
+   {
+    "q": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "flange": [
+     1.815,
+     0.0,
+     3.49
+    ],
+    "fk": [
+     1.815,
+     0.0,
+     3.49
+    ],
+    "err_mm": 0.0
+   },
+   {
+    "q": [
+     30,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "flange": [
+     1.5718,
+     0.9075,
+     3.49
+    ],
+    "fk": [
+     1.5718,
+     0.9075,
+     3.49
+    ],
+    "err_mm": 0.0
+   },
+   {
+    "q": [
+     0,
+     -20,
+     0,
+     0,
+     0,
+     0
+    ],
+    "flange": [
+     1.3099,
+     0.0,
+     3.8647
+    ],
+    "fk": [
+     1.3099,
+     0.0,
+     3.8647
+    ],
+    "err_mm": 0.0
+   },
+   {
+    "q": [
+     0,
+     0,
+     25,
+     0,
+     0,
+     0
+    ],
+    "flange": [
+     1.6686,
+     0.0,
+     2.9394
+    ],
+    "fk": [
+     1.6686,
+     0.0,
+     2.9394
+    ],
+    "err_mm": 0.0
+   },
+   {
+    "q": [
+     0,
+     0,
+     0,
+     0,
+     40,
+     0
+    ],
+    "flange": [
+     1.7472,
+     0.0,
+     3.3036
+    ],
+    "fk": [
+     1.7472,
+     0.0,
+     3.3036
+    ],
+    "err_mm": 0.0
+   },
+   {
+    "q": [
+     20,
+     -15,
+     30,
+     45,
+     -30,
+     60
+    ],
+    "flange": [
+     1.3586,
+     0.3854,
+     3.2163
+    ],
+    "fk": [
+     1.3586,
+     0.3854,
+     3.2163
+    ],
+    "err_mm": 0.0
+   }
+  ]
+ },
+ "v20": {
+  "version": "9d8b504d8044fc29716e23f9",
+  "branch": "6d0c38026b4b3fd78fc4abfb"
+ }
+}

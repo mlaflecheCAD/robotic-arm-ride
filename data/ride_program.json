@@ -1,0 +1,344 @@
+[
+ {
+  "name": "HOME",
+  "kuka": [
+   0.0,
+   -90.0,
+   90.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "mate": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "desc": "Mastering / park position, gondola upright at full height",
+  "hold": 0,
+  "flange": [
+   1.815,
+   0.0,
+   3.49
+  ],
+  "axis": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "up": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "minz": 2.14,
+  "inlim": true
+ },
+ {
+  "name": "LOAD",
+  "kuka": [
+   0.0,
+   -8.0,
+   76.0,
+   0.0,
+   -68.0,
+   0.0
+  ],
+  "mate": [
+   0.0,
+   -82.0,
+   14.0,
+   0.0,
+   68.0,
+   0.0
+  ],
+  "desc": "Station: gondola low and level at the platform, restraints open",
+  "hold": 30,
+  "flange": [
+   2.41,
+   0.0,
+   1.455
+  ],
+  "axis": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "up": [
+   -0.0,
+   0.0,
+   1.0
+  ],
+  "minz": 0.1,
+  "inlim": true
+ },
+ {
+  "name": "LIFT",
+  "kuka": [
+   0.0,
+   -72.0,
+   88.0,
+   0.0,
+   -26.0,
+   0.0
+  ],
+  "mate": [
+   0.0,
+   -18.0,
+   2.0,
+   0.0,
+   26.0,
+   0.0
+  ],
+  "desc": "Dispatch: lift clear of the platform, slight nose-up",
+  "hold": 0,
+  "flange": [
+   2.157,
+   0.0,
+   3.196
+  ],
+  "axis": [
+   0.985,
+   0.0,
+   0.174
+  ],
+  "up": [
+   -0.174,
+   0.0,
+   0.985
+  ],
+  "minz": 1.88,
+  "inlim": true
+ },
+ {
+  "name": "SWING LEFT",
+  "kuka": [
+   100.0,
+   -78.0,
+   90.0,
+   0.0,
+   -42.0,
+   0.0
+  ],
+  "mate": [
+   -100.0,
+   -12.0,
+   0.0,
+   0.0,
+   42.0,
+   0.0
+  ],
+  "desc": "Swing 100 deg left, riders tilted back 30 deg",
+  "hold": 0,
+  "flange": [
+   -0.349,
+   1.982,
+   3.395
+  ],
+  "axis": [
+   -0.15,
+   0.853,
+   0.5
+  ],
+  "up": [
+   0.087,
+   -0.492,
+   0.866
+  ],
+  "minz": 2.28,
+  "inlim": true
+ },
+ {
+  "name": "DIVE",
+  "kuka": [
+   160.0,
+   -48.0,
+   90.0,
+   0.0,
+   -2.0,
+   0.0
+  ],
+  "mate": [
+   -160.0,
+   -42.0,
+   0.0,
+   0.0,
+   2.0,
+   0.0
+  ],
+  "desc": "Dive toward the floor, riders face down 40 deg",
+  "hold": 0,
+  "flange": [
+   -2.177,
+   0.792,
+   2.298
+  ],
+  "axis": [
+   -0.72,
+   0.262,
+   -0.643
+  ],
+  "up": [
+   -0.604,
+   0.22,
+   0.766
+  ],
+  "minz": 0.7,
+  "inlim": true
+ },
+ {
+  "name": "INVERSION",
+  "kuka": [
+   60.0,
+   -82.0,
+   92.0,
+   0.0,
+   -10.0,
+   180.0
+  ],
+  "mate": [
+   -60.0,
+   -8.0,
+   -2.0,
+   0.0,
+   10.0,
+   180.0
+  ],
+  "desc": "Roll 180 deg on A6 - riders upside down (hold 10.5 s, -Gz window)",
+  "hold": 10.5,
+  "flange": [
+   0.985,
+   1.707,
+   3.3
+  ],
+  "axis": [
+   0.5,
+   0.866,
+   0.0
+  ],
+  "up": [
+   0.0,
+   -0.0,
+   -1.0
+  ],
+  "minz": 1.95,
+  "inlim": true
+ },
+ {
+  "name": "SIDE ROLL",
+  "kuka": [
+   -40.0,
+   -68.0,
+   90.0,
+   0.0,
+   -22.0,
+   90.0
+  ],
+  "mate": [
+   40.0,
+   -22.0,
+   0.0,
+   0.0,
+   22.0,
+   90.0
+  ],
+  "desc": "Quarter roll, riders on their side",
+  "hold": 0,
+  "flange": [
+   1.69,
+   -1.418,
+   3.015
+  ],
+  "axis": [
+   0.766,
+   -0.643,
+   0.0
+  ],
+  "up": [
+   -0.643,
+   -0.766,
+   0.0
+  ],
+  "minz": 1.67,
+  "inlim": true
+ },
+ {
+  "name": "SWING RIGHT",
+  "kuka": [
+   -110.0,
+   -72.0,
+   86.0,
+   0.0,
+   -39.0,
+   0.0
+  ],
+  "mate": [
+   110.0,
+   -18.0,
+   4.0,
+   0.0,
+   39.0,
+   0.0
+  ],
+  "desc": "Swing 110 deg right, riders tilted back",
+  "hold": 0,
+  "flange": [
+   -0.734,
+   -2.016,
+   3.303
+  ],
+  "axis": [
+   -0.31,
+   -0.852,
+   0.423
+  ],
+  "up": [
+   0.145,
+   0.397,
+   0.906
+  ],
+  "minz": 2.12,
+  "inlim": true
+ },
+ {
+  "name": "UNLOAD",
+  "kuka": [
+   0.0,
+   -8.0,
+   76.0,
+   0.0,
+   -68.0,
+   0.0
+  ],
+  "mate": [
+   0.0,
+   -82.0,
+   14.0,
+   0.0,
+   68.0,
+   0.0
+  ],
+  "desc": "Return to the station level; restraints unlock after standstill",
+  "hold": 30,
+  "flange": [
+   2.41,
+   0.0,
+   1.455
+  ],
+  "axis": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "up": [
+   -0.0,
+   0.0,
+   1.0
+  ],
+  "minz": 0.1,
+  "inlim": true
+ }
+]

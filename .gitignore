@@ -1,0 +1,40 @@
+# secrets
+.env*
+# environments / caches
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# generated media and heavy outputs (published as Onshape tabs instead)
+*.mp4
+*.jpg
+*.png
+*.hdr
+*.gltf
+*.glb
+*.stl
+*.usd
+*.usda
+*.usdc
+*.zip
+*.pdf
+*.blend
+*.log
+movie/frames*/
+movie/out*/
+movie/preview/
+movie/hudtest*/
+isaac/frames/
+isaac/results/
+# vendor material (KUKA data sheet text) and superseded files
+kuka/spec.txt
+share/*.src
+!share/ROBOTIC_ARM_RIDE.src
+rename_map.py
+api_calls.txt
+!.env.saas.example
+!.env.artifact.example
+# private: marketing/Prompt Studio tooling, big mesh caches
+movie/social20/
+movie/social_v2/
+*.npz

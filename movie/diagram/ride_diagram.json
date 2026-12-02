@@ -1,0 +1,10 @@
+{"type": "diagram", "layout": "flow", "dur": 16,
+ "title": "How the 6-Axis Robotic Arm Ride was built",
+ "subtitle": "Designed by agents in Onshape, simulated in NVIDIA Isaac Sim on Brev, every step kept in one document",
+ "stepsText": "Prompt | You describe the ride in plain language: KUKA arm, gondola, fence, controls | Claude Code\nAgents design it | Custom features, assemblies, wiring and drawings, built through the Onshape API | Onshape MCP + REST\nSimReady in Onshape | The RC-SIM assembly is published as physics-ready USD: masses, joints, drives | SimReady Publisher\n@ NVIDIA Brev | A GPU box on demand (NVIDIA L4) running the Isaac Sim container | GPU cloud | USD\n@ Isaac Sim 5.1 | GPU PhysX runs the full ride program at 240 Hz; RTX renders the movie | physics + render\nResults back in Onshape | Run report, movies and an assigned fix task land as tabs and Notes | tabs · Notes · task | results",
+ "containerTitle": "Onshape document", "containerSub": "the container · version control · audit of every prompt",
+ "outsideTitle": "NVIDIA cloud",
+ "railTitle": "Versions = the audit trail",
+ "railText": "v0.1, v0.5, v0.6, v0.9, v0.13, v0.15, v0.17, v0.18, v0.19, v0.20",
+ "railSub": "Each version stores the prompt that made it, the agent's API calls and what changed",
+ "footer": "Designed agentically in Onshape · simulated in Isaac Sim on Brev · audited in versions"}

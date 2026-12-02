@@ -1,0 +1,25 @@
+Type,Part Name,Quantity,Unit,Harnesses,Internal Part #,Supplier Part #,Manufacturer Part #,Supplier,Manufacturer,Lead Time,Lead Time Unit,Unit Cost,Wire Gauge,Wire Gauge Unit,Unit Mass,Unit Mass Unit,Total Mass,Total Mass Unit,Notes
+"Device","XR Robot Base Junction Box (16-pt terminal strip)","1","ea","Dress Pack A1-A6",,,,,,,,,,,,,,,
+"Accessory","Push-in terminal block 2.5 mm2, 2-pt feed-through, grey","56","ea","Dress Pack A1-A6, Seat 1, Seat 2",,,"NSYTRP22",,"Schneider Electric",,,,,,,,,,
+"Accessory","End cover 2-pt grey for NSYTRP22 push-in blocks","3","ea","Dress Pack A1-A6, Seat 1, Seat 2",,,"NSYTRACR22",,"Schneider Electric (Linergy)",,,,,,,,,,
+"Accessory","End stop with screw 9.5 mm, 35 mm DIN rail","6","ea","Dress Pack A1-A6, Seat 1, Seat 2",,,"NSYTRAABV35",,"Schneider Electric (Linergy)",,,,,,,,,,
+"Accessory","DIN rail 35 x 7.5 mm, perforated, galvanised steel, 2 m (cut to length)","2","ea","Dress Pack A1-A6, Seat 1, Seat 2",,,"NSYSDR200BD",,"Schneider Electric (Linergy)",,,,,,,,,,
+"Device","XG Gondola Backbone Junction Box (16-pt terminal strip)","1","ea","Dress Pack A1-A6, Seat 1, Seat 2",,,,,,,,,,,,,,,
+"Accessory","Push-in terminal block 2.5 mm2, protective earth, green-yellow","2","ea","Dress Pack A1-A6, Seat 1, Seat 2",,,"NSYTRP22PE",,"Schneider Electric",,,,,,,,,,
+"Device","M12 A-coded 4-pin Safety Sensor","4","ea","Seat 1, Seat 2",,,,,,,,,,,,,,,
+"Device","Hydraulic Valve Coil, EN 175301-803 Form A","2","ea","Seat 1, Seat 2",,,,,,,,,,,,,,,
+"Device","Dual Pawl Solenoid Pair (A/B)","2","ea","Seat 1, Seat 2",,,,,,,,,,,,,,,
+"Connector","M12 A-coded 4-pin female, molded cordset head","4","ea","Seat 1, Seat 2",,,"INCLUDED IN XZCP1141L2 - DO NOT ORDER",,"Schneider Electric (Telemecanique Sensors)",,,,,,,,,,
+"Contact","Integral contact, molded cordset","16","ea","Seat 1, Seat 2",,,"INCLUDED IN XZCP1141L2 - DO NOT ORDER",,"Schneider Electric (Telemecanique Sensors)",,,,,,,,,,
+"Connector","DIN 43650 / EN 175301-803 Form A valve plug","2","ea","Seat 1, Seat 2",,,"XZCC43FCP40B",,"Telemecanique",,,,,,,,,,
+"Contact","Ferrule 0.75 mm2 insulated","14","ea","Seat 1, Seat 2",,,"DZ5CE007",,"Schneider Electric",,,,,,,,,,
+"Connector","M12 A-coded 4-pin female, field-wireable","2","ea","Seat 1, Seat 2",,,"XZCC12FDM40B",,"Telemecanique",,,,,,,,,,
+"Cable","Dress Pack 16 x 0.5 mm² PUR, torsion rated","275.591","in","Dress Pack A1-A6",,,,,,,,,,,,,,,""
+"Cable","M12 A-coded 4-pin Cordset, PUR 0.34 mm², drag-chain rated","314.961","in","Seat 1, Seat 2",,,"XZCP1141L2",,"Schneider Electric (Telemecanique Sensors)",,,,,,,,,,""
+"Cable","3 x 0.75 mm² PUR with EN 175301-803 Form A Plug","137.796","in","Seat 1, Seat 2",,,,,,,,,,,,,,,""
+"Cable","4 x 0.75 mm² PUR","137.796","in","Seat 1, Seat 2",,,,,,,,,,,,,,,""
+"Accessory","Ferrule 0.5 mm2 insulated","28","ea","Dress Pack A1-A6",,,"DZ5CE005",,"Schneider Electric",,,,,,,,,,
+"Accessory","Ferrule 0.34 mm2 insulated","16","ea","Seat 1, Seat 2",,,"DZ5CE003",,"Schneider Electric",,,,,,,,,,
+"Accessory","Ferrule 0.75 mm2 insulated (accessory)","6","ea","Seat 1, Seat 2",,,"DZ5CE007",,"Schneider Electric",,,,,,,,,,
+"Accessory","Twin ferrule 2 x 0.75 mm2 insulated","4","ea","Seat 1, Seat 2",,,"AZ5DE007",,"Schneider Electric",,,,,,,,,,
+"Total Mass","","","",,,,,,,,,,,,,,,,

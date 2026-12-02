@@ -1,0 +1,10 @@
+V = {"seats": 2, "pitch": "0.66 m", "riderMass": 136.078, "riderCgFwd": "0.20 m", "riderCgUp": "0.25 m",
+     "nOp": 1.7, "nEs": 2.0, "impact": 1.2, "sf": 1.33,
+     "flangeAboveSeat": "0.30 m", "backboneTop": "0.80 m", "bb": "0.10 m", "bd": "0.06 m", "bt": "0.004 m",
+     "pb": "0.05 m", "pt": "0.004 m", "platDepth": "0.55 m", "tA": "0.03 m", "tH": "0.016 m", "tg": "0.010 m",
+     "weldA": "0.008 m", "footOd": "0.0424 m", "footDrop": "0.30 m", "restOd": "0.0483 m", "restWall": "0.004 m", "bendK": 3, "headTop": "0.96 m",
+     "restOpen": "0 deg", "lockBore": "0.04 m", "lockLever": "0.10 m", "lockPmax": 250, "ratR": "0.09 m", "ratT": "0.012 m", "shaftDia": "0.04 m", "alloyFy": 650,
+     "theme": "RED", "shellR": "0.95 m", "noseL": "0.35 m", "noseTip": "0.35 m", "shellT": "0.0025 m",
+     "sill": "0.18 m", "fins": True, "finSpan": "0.35 m",
+     "promptSummary": "Structurally sound fabricated ride gondola on the real KUKA flange: welded mitered RHS + bent tube, ISO 9409 adapter, simple themed rocket/space-capsule shell, gated against KUKA payload diagram and flange loads.",
+     "promptV1": "The ride needs to be structurally sound, welded frames with trimmed corners or bent tube, fabricated construction; the rider shell can be a simple representation; rides are heavily themed (rocket / space capsule)."}

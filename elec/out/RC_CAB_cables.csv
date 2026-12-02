@@ -1,0 +1,10 @@
+Cable,Panel end,Field end,Type,Note
+W01,"Q1:L1, Q1:L2, Q1:L3, PE:1",CAB Q1,4/C 8 AWG TC-ER,"Incoming 480 VAC 3-ph 60 Hz, by others; feeder OCPD 50 A max"
+W02,"X1:1F, X1:2F, X1:3F, X1:4F",A10 X1,4/C 10 AWG TC-ER (KUKA mains cable),"KR C5 mains 480 VAC, 32 A; disconnected by KM1 + KM2 (STOP 0)"
+W05,"X4:1F, X4:2F, X4:3F, X4:4F, X4:37F, X4:38F",CON X31,"1 x 25/C 18 AWG TC-ER, overall shield","Operator console: E-stop, two-hand, ride stop, keys, reset, lights, 24 V"
+W06,"X4:5F, X4:6F, X4:7F, X4:8F",ES1 X41,4/C 18 AWG TC-ER,"Platform E-stop station 1, dual channel"
+W07,"X4:9F, X4:10F, X4:11F, X4:12F",ES2 X42,4/C 18 AWG TC-ER,"Platform E-stop station 2, dual channel"
+W08,"X4:13F, X4:14F, X4:15F, X4:16F, X4:17F, X4:18F",B1,8/C 18 AWG TC-ER,"Fence gate 1 interlock: 2 NC, lock monitor, lock solenoid"
+W13,"X4:21F, X4:22F, X4:23F, X4:24F, X4:25F, X4:26F",B2,8/C 18 AWG TC-ER,"Fence gate 2 interlock: 2 NC, lock monitor, lock solenoid"
+W09,"X4:29F, X4:30F, X4:31F, X4:32F, X4:33F, X4:34F",XR,16/C 18 AWG TC-ER,"Robot base JB: seats 1-2 restraint-closed + pawl sensors (OSSD), lock 1 valves, lock 2 pawl solenoids, 24 V"
+W03,"X4:51F, X4:52F, X4:53F, X4:54F",A10 X11,4/C 18 AWG TC-ER,"KR C5 external E-stop, dual channel (K10 contacts) - hardwired backup to PROFIsafe"

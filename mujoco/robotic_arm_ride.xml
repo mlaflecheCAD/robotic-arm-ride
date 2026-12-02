@@ -1,0 +1,85 @@
+<mujoco model="robotic_arm_ride">
+  <compiler angle="radian" meshdir="meshes"/>
+  <option timestep="0.001" gravity="0 0 -9.80665" integrator="implicitfast"/>
+  <visual><global offwidth="1280" offheight="720"/><quality shadowsize="4096"/></visual>
+  <asset>
+    <texture name="grid" type="2d" builtin="checker" rgb1=".85 .85 .85" rgb2=".75 .75 .75" width="512" height="512"/>
+    <material name="grid" texture="grid" texrepeat="8 8"/>
+    <mesh name="Link_0_Base" file="Link_0_Base.stl"/>
+    <mesh name="Link_1_Shoulder" file="Link_1_Shoulder.stl"/>
+    <mesh name="Link_2_UpperArm" file="Link_2_UpperArm.stl"/>
+    <mesh name="Link_3_Elbow" file="Link_3_Elbow.stl"/>
+    <mesh name="Link_4_Forearm" file="Link_4_Forearm.stl"/>
+    <mesh name="Link_5_Wrist" file="Link_5_Wrist.stl"/>
+    <mesh name="Link_6_Flange" file="Link_6_Flange.stl"/>
+    <mesh name="Flange_Adapter" file="Flange_Adapter.stl"/>
+    <mesh name="Seat_Shell_1" file="Seat_Shell_1.stl"/>
+    <mesh name="Restraint_OTS_1" file="Restraint_OTS_1.stl"/>
+    <mesh name="Seat_Shell_2" file="Seat_Shell_2.stl"/>
+    <mesh name="Restraint_OTS_2" file="Restraint_OTS_2.stl"/>
+    <mesh name="Footrest" file="Footrest.stl"/>
+    <mesh name="Mount_Pedestal" file="Mount_Pedestal.stl"/>
+  </asset>
+  <worldbody>
+    <light pos="4 -6 9" dir="-0.4 0.6 -1" directional="true"/>
+    <geom name="floor" type="plane" size="12 12 0.1" material="grid" contype="0" conaffinity="0"/>
+    <geom type="mesh" mesh="Mount_Pedestal" rgba="0.15 0.25 0.6 1" contype="0" conaffinity="0"/>
+    <geom type="mesh" mesh="Link_0_Base" rgba="0.45 0.62 0.78 1" contype="0" conaffinity="0"/>
+    <body name="Link_1_Shoulder">
+      <joint name="J1" type="hinge" pos="0 0 1.31413" axis="0 0 1" range="-3.22886 3.22886" limited="true" armature="21.26" damping="425.2"/>
+      <inertial pos="0.163062 -0.00994141 1.69878" mass="504.069" fullinertia="52.3867 74.0048 39.0526 1.31011 -12.3707 1.74546"/>
+      <geom type="mesh" mesh="Link_1_Shoulder" rgba="0.45 0.62 0.78 1" mass="0" contype="0" conaffinity="0"/>
+      <body name="Link_2_UpperArm">
+        <joint name="J2" type="hinge" pos="0.4245 0 2.0471" axis="0 1 0" range="-1.5708 1.5708" limited="true" armature="20.25" damping="404.9"/>
+        <inertial pos="0.578316 0.251431 2.62115" mass="364.945" fullinertia="80.601 87.1023 9.37677 0 -20.5607 -1.18349e-15"/>
+        <geom type="mesh" mesh="Link_2_UpperArm" rgba="0.45 0.62 0.78 1" mass="0" contype="0" conaffinity="0"/>
+        <body name="Link_3_Elbow">
+          <joint name="J3" type="hinge" pos="0.732132 0 3.1952" axis="0 1 0" range="-3.92699 0.785398" limited="true" armature="10.03" damping="200.5"/>
+          <inertial pos="0.743977 0.0018429 3.1952" mass="281.82" fullinertia="4.36237 7.28209 7.34356 0.00615177 0 0"/>
+          <geom type="mesh" mesh="Link_3_Elbow" rgba="0.45 0.62 0.78 1" mass="0" contype="0" conaffinity="0"/>
+          <body name="Link_4_Forearm">
+            <joint name="J4" type="hinge" pos="1.03636 0 3.1952" axis="1 0 0" range="-6.10865 6.10865" limited="true" armature="3.172" damping="63.44"/>
+            <inertial pos="1.54795 6.62639e-18 3.1952" mass="128.22" fullinertia="1.36035 12.0647 12.2994 0 1.59278e-16 0"/>
+            <geom type="mesh" mesh="Link_4_Forearm" rgba="0.45 0.62 0.78 1" mass="0" contype="0" conaffinity="0"/>
+            <body name="Link_5_Wrist">
+              <joint name="J5" type="hinge" pos="1.94903 0 3.1952" axis="0 1 0" range="-2.18166 2.18166" limited="true" armature="3.172" damping="63.44"/>
+              <inertial pos="2.00653 -1.16624e-07 3.1952" mass="37.6684" fullinertia="0.110048 0.295909 0.305858 1.34359e-07 -1.15282e-06 6.21092e-07"/>
+              <geom type="mesh" mesh="Link_5_Wrist" rgba="0.45 0.62 0.78 1" mass="0" contype="0" conaffinity="0"/>
+              <body name="Link_6_Gondola">
+                <joint name="J6" type="hinge" pos="2.16558 0 3.1952" axis="1 0 0" range="-6.10865 6.10865" limited="true" armature="0.5" damping="8.594"/>
+                <inertial pos="2.63219 -1.82161e-06 3.16494" mass="444.1" fullinertia="88.5889 64.2898 74.8014 -0.000379924 13.7894 -9.87397e-05"/>
+                <geom type="mesh" mesh="Link_6_Flange" rgba="0.45 0.62 0.78 1" mass="0" contype="0" conaffinity="0"/>
+                <geom type="mesh" mesh="Flange_Adapter" rgba="0.5 0.5 0.5 1" mass="0" contype="0" conaffinity="0"/>
+                <geom type="mesh" mesh="Seat_Shell_1" rgba="0.6 0.6 0.6 1" mass="0" contype="0" conaffinity="0"/>
+                <geom type="mesh" mesh="Seat_Shell_2" rgba="0.6 0.6 0.6 1" mass="0" contype="0" conaffinity="0"/>
+                <geom type="mesh" mesh="Restraint_OTS_1" rgba="0.3 0.3 0.3 1" mass="0" contype="0" conaffinity="0"/>
+                <geom type="mesh" mesh="Restraint_OTS_2" rgba="0.3 0.3 0.3 1" mass="0" contype="0" conaffinity="0"/>
+                <geom type="mesh" mesh="Footrest" rgba="0.75 0.75 0.75 1" mass="0" contype="0" conaffinity="0"/>
+                <geom name="rider1" type="ellipsoid" pos="2.67158 -0.311 3.3952" size="0.2 0.21 0.42" rgba="0.9 0.5 0.2 0.5" mass="0" contype="0" conaffinity="0"/>
+                <geom name="rider2" type="ellipsoid" pos="2.67158 0.311 3.3952" size="0.2 0.21 0.42" rgba="0.9 0.5 0.2 0.5" mass="0" contype="0" conaffinity="0"/>
+                <site name="rider" pos="2.67158 0 3.1952" quat="1 0 -0 0" size="0.05"/>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <position name="J1_servo" joint="J1" kp="1.02045e+06" kv="81636.4" forcerange="-85037.9 85037.9" forcelimited="true" ctrlrange="-3.22886 3.22886" ctrllimited="true"/>
+    <position name="J2_servo" joint="J2" kp="971878" kv="77750.2" forcerange="-80989.8 80989.8" forcelimited="true" ctrlrange="-1.5708 1.5708" ctrllimited="true"/>
+    <position name="J3_servo" joint="J3" kp="481277" kv="38502.2" forcerange="-40106.4 40106.4" forcelimited="true" ctrlrange="-3.92699 0.785398" ctrllimited="true"/>
+    <position name="J4_servo" joint="J4" kp="152263" kv="12181.1" forcerange="-12688.6 12688.6" forcelimited="true" ctrlrange="-6.10865 6.10865" ctrllimited="true"/>
+    <position name="J5_servo" joint="J5" kp="152263" kv="12181.1" forcerange="-12688.6 12688.6" forcelimited="true" ctrlrange="-2.18166 2.18166" ctrllimited="true"/>
+    <position name="J6_servo" joint="J6" kp="20624.5" kv="1649.96" forcerange="-1718.7 1718.7" forcelimited="true" ctrlrange="-6.10865 6.10865" ctrllimited="true"/>
+  </actuator>
+  <sensor>
+    <accelerometer name="rider_acc" site="rider"/>
+    <actuatorfrc name="J1_torque" actuator="J1_servo"/>
+    <actuatorfrc name="J2_torque" actuator="J2_servo"/>
+    <actuatorfrc name="J3_torque" actuator="J3_servo"/>
+    <actuatorfrc name="J4_torque" actuator="J4_servo"/>
+    <actuatorfrc name="J5_torque" actuator="J5_servo"/>
+    <actuatorfrc name="J6_torque" actuator="J6_servo"/>
+  </sensor>
+</mujoco>

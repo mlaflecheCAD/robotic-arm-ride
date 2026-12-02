@@ -1,0 +1,79 @@
+<?xml version="1.0"?>
+<robot name="robotic_arm_ride">
+  <!-- Generated from Onshape doc fdb55a12 (saas). Zero joint angle = Part Studio preview pose; spec angle = URDF angle + pose. -->
+  <link name="base_link">
+    <inertial><origin xyz="1.20487e-17 2.48133e-17 0.724547" rpy="0 0 0"/><mass value="950.763"/><inertia ixx="225.004" ixy="3.94731e-33" ixz="1.35907e-14" iyy="225.004" iyz="3.48775e-16" izz="73.6992"/></inertial>
+    <visual name="Mount_Pedestal"><origin xyz="-0 -0 -0" rpy="0 0 0"/><geometry><mesh filename="meshes/Mount_Pedestal.stl"/></geometry></visual>
+    <visual name="Link_0_Base"><origin xyz="-0 -0 -0" rpy="0 0 0"/><geometry><mesh filename="meshes/Link_0_Base.stl"/></geometry></visual>
+  </link>
+  <link name="link1_shoulder">
+    <inertial><origin xyz="0.163062 -0.00994141 0.384655" rpy="0 0 0"/><mass value="504.069"/><inertia ixx="52.3867" ixy="1.31011" ixz="-12.3707" iyy="74.0048" iyz="1.74546" izz="39.0526"/></inertial>
+    <visual name="Link_1_Shoulder"><origin xyz="-0 -0 -1.31413" rpy="0 0 0"/><geometry><mesh filename="meshes/Link_1_Shoulder.stl"/></geometry></visual>
+  </link>
+  <joint name="J1" type="revolute">
+    <parent link="base_link"/><child link="link1_shoulder"/>
+    <origin xyz="0 0 1.31413" rpy="0 0 0"/><axis xyz="0 0 1"/>
+    <limit lower="-3.22886" upper="3.22886" effort="85037.9" velocity="1.0472"/>
+    <dynamics damping="425.189" friction="0"/>
+  </joint>
+  <link name="link2_upper_arm">
+    <inertial><origin xyz="0.153816 0.251431 0.57405" rpy="0 0 0"/><mass value="364.945"/><inertia ixx="80.601" ixy="0" ixz="-20.5607" iyy="87.1023" iyz="-1.18349e-15" izz="9.37677"/></inertial>
+    <visual name="Link_2_UpperArm"><origin xyz="-0.4245 -0 -2.0471" rpy="0 0 0"/><geometry><mesh filename="meshes/Link_2_UpperArm.stl"/></geometry></visual>
+  </link>
+  <joint name="J2" type="revolute">
+    <parent link="link1_shoulder"/><child link="link2_upper_arm"/>
+    <origin xyz="0.4245 0 0.73297" rpy="0 0 0"/><axis xyz="0 1 0"/>
+    <limit lower="-1.5708" upper="1.5708" effort="80989.8" velocity="1.0472"/>
+    <dynamics damping="404.949" friction="0"/>
+  </joint>
+  <link name="link3_elbow">
+    <inertial><origin xyz="0.0118448 0.0018429 -8.88178e-16" rpy="0 0 0"/><mass value="281.82"/><inertia ixx="4.36237" ixy="0.00615177" ixz="0" iyy="7.28209" iyz="0" izz="7.34356"/></inertial>
+    <visual name="Link_3_Elbow"><origin xyz="-0.732132 -0 -3.1952" rpy="0 0 0"/><geometry><mesh filename="meshes/Link_3_Elbow.stl"/></geometry></visual>
+  </link>
+  <joint name="J3" type="revolute">
+    <parent link="link2_upper_arm"/><child link="link3_elbow"/>
+    <origin xyz="0.307632 0 1.1481" rpy="0 0 0"/><axis xyz="0 1 0"/>
+    <limit lower="-3.92699" upper="0.785398" effort="40106.4" velocity="1.0472"/>
+    <dynamics damping="200.532" friction="0"/>
+  </joint>
+  <link name="link4_forearm">
+    <inertial><origin xyz="0.511597 6.62639e-18 0" rpy="0 0 0"/><mass value="128.22"/><inertia ixx="1.36035" ixy="0" ixz="1.59278e-16" iyy="12.0647" iyz="0" izz="12.2994"/></inertial>
+    <visual name="Link_4_Forearm"><origin xyz="-1.03636 -0 -3.1952" rpy="0 0 0"/><geometry><mesh filename="meshes/Link_4_Forearm.stl"/></geometry></visual>
+  </link>
+  <joint name="J4" type="revolute">
+    <parent link="link3_elbow"/><child link="link4_forearm"/>
+    <origin xyz="0.304225 0 -8.88178e-16" rpy="0 0 0"/><axis xyz="1 0 0"/>
+    <limit lower="-6.10865" upper="6.10865" effort="12688.6" velocity="1.5708"/>
+    <dynamics damping="63.443" friction="0"/>
+  </joint>
+  <link name="link5_wrist">
+    <inertial><origin xyz="0.0574989 -1.16624e-07 7.71401e-07" rpy="0 0 0"/><mass value="37.6684"/><inertia ixx="0.110048" ixy="1.34359e-07" ixz="-1.15282e-06" iyy="0.295909" iyz="6.21092e-07" izz="0.305858"/></inertial>
+    <visual name="Link_5_Wrist"><origin xyz="-1.94903 -0 -3.1952" rpy="0 0 0"/><geometry><mesh filename="meshes/Link_5_Wrist.stl"/></geometry></visual>
+  </link>
+  <joint name="J5" type="revolute">
+    <parent link="link4_forearm"/><child link="link5_wrist"/>
+    <origin xyz="0.912675 0 0" rpy="0 0 0"/><axis xyz="0 1 0"/>
+    <limit lower="-2.18166" upper="2.18166" effort="12688.6" velocity="1.5708"/>
+    <dynamics damping="63.443" friction="0"/>
+  </joint>
+  <link name="link6_gondola">
+    <inertial><origin xyz="0.466608 -1.82161e-06 -0.0302626" rpy="0 0 0"/><mass value="444.1"/><inertia ixx="88.5889" ixy="-0.000379924" ixz="13.7894" iyy="64.2898" iyz="-9.87397e-05" izz="74.8014"/></inertial>
+    <visual name="Link_6_Flange"><origin xyz="-2.16558 -0 -3.1952" rpy="0 0 0"/><geometry><mesh filename="meshes/Link_6_Flange.stl"/></geometry></visual>
+    <visual name="Flange_Adapter"><origin xyz="-2.16558 -0 -3.1952" rpy="0 0 0"/><geometry><mesh filename="meshes/Flange_Adapter.stl"/></geometry></visual>
+    <visual name="Seat_Shell_1"><origin xyz="-2.16558 -0 -3.1952" rpy="0 0 0"/><geometry><mesh filename="meshes/Seat_Shell_1.stl"/></geometry></visual>
+    <visual name="Restraint_OTS_1"><origin xyz="-2.16558 -0 -3.1952" rpy="0 0 0"/><geometry><mesh filename="meshes/Restraint_OTS_1.stl"/></geometry></visual>
+    <visual name="Seat_Shell_2"><origin xyz="-2.16558 -0 -3.1952" rpy="0 0 0"/><geometry><mesh filename="meshes/Seat_Shell_2.stl"/></geometry></visual>
+    <visual name="Restraint_OTS_2"><origin xyz="-2.16558 -0 -3.1952" rpy="0 0 0"/><geometry><mesh filename="meshes/Restraint_OTS_2.stl"/></geometry></visual>
+    <visual name="Footrest"><origin xyz="-2.16558 -0 -3.1952" rpy="0 0 0"/><geometry><mesh filename="meshes/Footrest.stl"/></geometry></visual>
+    <visual name="rider1"><origin xyz="0.506 -0.311 0.2" rpy="0 0 0"/><geometry><sphere radius="0.3"/></geometry></visual>
+    <visual name="rider2"><origin xyz="0.506 0.311 0.2" rpy="0 0 0"/><geometry><sphere radius="0.3"/></geometry></visual>
+  </link>
+  <joint name="J6" type="revolute">
+    <parent link="link5_wrist"/><child link="link6_gondola"/>
+    <origin xyz="0.21655 0 0" rpy="0 0 0"/><axis xyz="1 0 0"/>
+    <limit lower="-6.10865" upper="6.10865" effort="1718.7" velocity="2.0944"/>
+    <dynamics damping="8.59352" friction="0"/>
+  </joint>
+  <link name="rider_site"><inertial><mass value="0.001"/><inertia ixx="1e-6" ixy="0" ixz="0" iyy="1e-6" iyz="0" izz="1e-6"/></inertial></link>
+  <joint name="rider_site_fixed" type="fixed"><parent link="link6_gondola"/><child link="rider_site"/><origin xyz="0.506 0 0" rpy="0 0 0"/></joint>
+</robot>

@@ -1,0 +1,89 @@
+&ACCESS RVP
+&REL 1
+DEF ROBOTIC_ARM_RIDE( )
+; 6-Axis Robotic Arm Ride program - KUKA KR 600 R2830 F + Ride Gondola (531 kg payload)
+; generated from ride_program.json (Onshape doc fdb55a12, v0.8). Axis values = KUKA axis angles (deg).
+; Safety: F-CPU permissives on $IN[] via PROFIsafe; SafeOperation cartesian workspace + velocity monitoring active.
+; Load data: TOOL_DATA[1] = gondola + 2 patrons (verify with KUKA.Load before commissioning).
+
+DECL E6AXIS XP_HOME = {A1 0.0, A2 -90.0, A3 90.0, A4 0.0, A5 0.0, A6 0.0, E1 0.0, E2 0.0, E3 0.0, E4 0.0, E5 0.0, E6 0.0}
+DECL E6AXIS XP_LOAD = {A1 0.0, A2 -8.0, A3 76.0, A4 0.0, A5 -68.0, A6 0.0, E1 0.0, E2 0.0, E3 0.0, E4 0.0, E5 0.0, E6 0.0}
+DECL E6AXIS XP_LIFT = {A1 0.0, A2 -72.0, A3 88.0, A4 0.0, A5 -26.0, A6 0.0, E1 0.0, E2 0.0, E3 0.0, E4 0.0, E5 0.0, E6 0.0}
+DECL E6AXIS XP_SWING_LEFT = {A1 100.0, A2 -78.0, A3 90.0, A4 0.0, A5 -42.0, A6 0.0, E1 0.0, E2 0.0, E3 0.0, E4 0.0, E5 0.0, E6 0.0}
+DECL E6AXIS XP_DIVE = {A1 160.0, A2 -48.0, A3 90.0, A4 0.0, A5 -2.0, A6 0.0, E1 0.0, E2 0.0, E3 0.0, E4 0.0, E5 0.0, E6 0.0}
+DECL E6AXIS XP_INVERSION = {A1 60.0, A2 -82.0, A3 92.0, A4 0.0, A5 -10.0, A6 180.0, E1 0.0, E2 0.0, E3 0.0, E4 0.0, E5 0.0, E6 0.0}
+DECL E6AXIS XP_SIDE_ROLL = {A1 -40.0, A2 -68.0, A3 90.0, A4 0.0, A5 -22.0, A6 90.0, E1 0.0, E2 0.0, E3 0.0, E4 0.0, E5 0.0, E6 0.0}
+DECL E6AXIS XP_SWING_RIGHT = {A1 -110.0, A2 -72.0, A3 86.0, A4 0.0, A5 -39.0, A6 0.0, E1 0.0, E2 0.0, E3 0.0, E4 0.0, E5 0.0, E6 0.0}
+
+INI
+BAS(#INITMOV, 0)
+$TOOL = TOOL_DATA[1]
+$LOAD = LOAD_DATA[1]
+$APO.CPTP = 30
+
+PTP XP_HOME
+PTP XP_LOAD
+
+LOOP
+  ; --- station: wait for unload / load, restraints locked, gate closed, two-hand dispatch ---
+  WAIT FOR $IN[101] AND $IN[102] AND $IN[103]   ; restraints locked (K3), gate closed (K2), dispatch permissive (F-CPU)
+  ; Dispatch: lift clear of the platform, slight nose-up
+  $VEL_AXIS[1] = 5
+  $VEL_AXIS[2] = 21
+  $VEL_AXIS[3] = 5
+  $VEL_AXIS[4] = 5
+  $VEL_AXIS[5] = 15
+  $VEL_AXIS[6] = 5
+  PTP XP_LIFT C_PTP
+  ; Swing 100 deg left, riders tilted back 30 deg
+  $VEL_AXIS[1] = 31
+  $VEL_AXIS[2] = 5
+  $VEL_AXIS[3] = 5
+  $VEL_AXIS[4] = 5
+  $VEL_AXIS[5] = 6
+  $VEL_AXIS[6] = 5
+  PTP XP_SWING_LEFT C_PTP
+  ; Dive toward the floor, riders face down 40 deg
+  $VEL_AXIS[1] = 21
+  $VEL_AXIS[2] = 11
+  $VEL_AXIS[3] = 5
+  $VEL_AXIS[4] = 5
+  $VEL_AXIS[5] = 16
+  $VEL_AXIS[6] = 5
+  PTP XP_DIVE C_PTP
+  ; Roll 180 deg on A6 - riders upside down (hold 10.5 s, -Gz window)
+  $VEL_AXIS[1] = 31
+  $VEL_AXIS[2] = 11
+  $VEL_AXIS[3] = 5
+  $VEL_AXIS[4] = 5
+  $VEL_AXIS[5] = 5
+  $VEL_AXIS[6] = 41
+  PTP XP_INVERSION
+  WAIT SEC 10.5
+  ; Quarter roll, riders on their side
+  $VEL_AXIS[1] = 42
+  $VEL_AXIS[2] = 6
+  $VEL_AXIS[3] = 5
+  $VEL_AXIS[4] = 5
+  $VEL_AXIS[5] = 6
+  $VEL_AXIS[6] = 27
+  PTP XP_SIDE_ROLL C_PTP
+  ; Swing 110 deg right, riders tilted back
+  $VEL_AXIS[1] = 22
+  $VEL_AXIS[2] = 5
+  $VEL_AXIS[3] = 5
+  $VEL_AXIS[4] = 5
+  $VEL_AXIS[5] = 6
+  $VEL_AXIS[6] = 20
+  PTP XP_SWING_RIGHT C_PTP
+  ; Return to the station level; restraints unlock after standstill
+  $VEL_AXIS[1] = 23
+  $VEL_AXIS[2] = 14
+  $VEL_AXIS[3] = 5
+  $VEL_AXIS[4] = 5
+  $VEL_AXIS[5] = 7
+  $VEL_AXIS[6] = 5
+  PTP XP_LOAD
+  WAIT FOR $IN[104]   ; standstill monitored -> F-CPU releases restraint unlock (S4)
+ENDLOOP
+END

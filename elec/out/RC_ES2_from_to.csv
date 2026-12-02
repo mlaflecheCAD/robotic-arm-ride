@@ -1,0 +1,5 @@
+Wire,From Ref,From Pin,To Ref,To Pin,Color,Gauge,Stripe,Signal
+705,X42,1,S12,11,Orange,18,,Platform E-stop S12 ch A out
+706,X42,2,S12,12,Orange,18,,Platform E-stop S12 ch A return
+707,X42,3,S12,21,Orange,18,,Platform E-stop S12 ch B out
+708,X42,4,S12,22,Orange,18,,Platform E-stop S12 ch B return

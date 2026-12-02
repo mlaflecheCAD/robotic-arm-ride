@@ -1,0 +1,26 @@
+Ref,Type,Location,Qty,Description
+Q1,DISC_3P_63A,1,,Main disconnect 480 VAC 3-ph 63 A
+F1,CB_3P_32A,1,,KR C5 robot controller feed 32 A
+KM1,CONT_40A_24VDC,1,,Safety contactor 1 - KR C5 mains (STOP 0)
+KM2,CONT_40A_24VDC,1,,Safety contactor 2 - KR C5 mains (STOP 0)
+F2,CB_3P_10A,1,,G1 power supply primary 10 A
+G1,PSU_24V_20A,2,,24 VDC power supply 20 A
+F10,CB_1P,2,,24 VDC safety PLC and I/O 6 A
+F11,CB_1P,2,,24 VDC field safety devices 4 A
+F12,CB_1P,2,,"24 VDC console, HMI, lights 4 A"
+F13,CB_1P,2,,"24 VDC switch, restraint valves 4 A"
+K10,SAFETY_RLY,2,,Robot external E-stop output relay (to KR C5 X11)
+X10,ETH_SWITCH_8,2,,PROFINET managed switch
+K1,FCPU,3,,Safety PLC F-CPU
+K2,FDI_16,3,,"F-DI 1: E-stops, gate, EDM"
+K3,FDI_16,3,,"F-DI 2: restraints, two-hand dispatch, ride stop, mode"
+K4,FDQ_8,3,,"F-DQ: KM1 / KM2, restraint locks, K10"
+K5,DIDQ_16,3,,"Standard I/O: lights, key, reset"
+X1,TB_10,4,4,Robot controller power terminals 10 mm2
+X3,TB_2_5,4,8,24 VDC distribution terminals
+X4,TB_2_5,5,64,Safety field I/O terminals
+X5,TB_2_5,4,16,Console standard I/O terminals
+PE,TB_PE,4,8,Protective earth terminals
+H10,LIGHT_24V,D,,Control power on (white)
+H11,LIGHT_24V,D,,Ride fault (red)
+S20,PB_NO,D,,Safety reset (blue)

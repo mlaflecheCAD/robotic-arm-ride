@@ -1,0 +1,98 @@
+[
+ {
+  "joint": "J1",
+  "gravity_torque_now_Nm": 0,
+  "gravity_torque_worst_Nm": 0,
+  "inertia_about_axis_kgm2": 3661.6,
+  "stiffness_Nm_per_rad": 1000000.0,
+  "damping_Nms_per_rad": 121000.0,
+  "max_velocity_deg_s": 80,
+  "max_velocity_rad_s": 1.396,
+  "torque_needed_Nm": 10225,
+  "max_force_Nm": 15300.0,
+  "spec_bound": [
+   "foundation M(r) max, torque about A1",
+   45500
+  ]
+ },
+ {
+  "joint": "J2",
+  "gravity_torque_now_Nm": 12334,
+  "gravity_torque_worst_Nm": 22362,
+  "inertia_about_axis_kgm2": 4035.4,
+  "stiffness_Nm_per_rad": 25600000.0,
+  "damping_Nms_per_rad": 643000.0,
+  "max_velocity_deg_s": 75,
+  "max_velocity_rad_s": 1.309,
+  "torque_needed_Nm": 32927,
+  "max_force_Nm": 49400.0,
+  "spec_bound": [
+   "none in spec",
+   null
+  ]
+ },
+ {
+  "joint": "J3",
+  "gravity_torque_now_Nm": 12333,
+  "gravity_torque_worst_Nm": 12341,
+  "inertia_about_axis_kgm2": 1959.6,
+  "stiffness_Nm_per_rad": 14100000.0,
+  "damping_Nms_per_rad": 333000.0,
+  "max_velocity_deg_s": 70,
+  "max_velocity_rad_s": 1.222,
+  "torque_needed_Nm": 17129,
+  "max_force_Nm": 25700.0,
+  "spec_bound": [
+   "none in spec",
+   null
+  ]
+ },
+ {
+  "joint": "J4",
+  "gravity_torque_now_Nm": 35,
+  "gravity_torque_worst_Nm": 175,
+  "inertia_about_axis_kgm2": 164.1,
+  "stiffness_Nm_per_rad": 1000000.0,
+  "damping_Nms_per_rad": 25600.0,
+  "max_velocity_deg_s": 70,
+  "max_velocity_rad_s": 1.222,
+  "torque_needed_Nm": 576,
+  "max_force_Nm": 900.0,
+  "spec_bound": [
+   "none in spec",
+   null
+  ]
+ },
+ {
+  "joint": "J5",
+  "gravity_torque_now_Nm": 3620,
+  "gravity_torque_worst_Nm": 3620,
+  "inertia_about_axis_kgm2": 359.7,
+  "stiffness_Nm_per_rad": 4150000.0,
+  "damping_Nms_per_rad": 77300.0,
+  "max_velocity_deg_s": 70,
+  "max_velocity_rad_s": 1.222,
+  "torque_needed_Nm": 4499,
+  "max_force_Nm": 6700.0,
+  "spec_bound": [
+   "none in spec",
+   null
+  ]
+ },
+ {
+  "joint": "J6",
+  "gravity_torque_now_Nm": 2,
+  "gravity_torque_worst_Nm": 75,
+  "inertia_about_axis_kgm2": 158.7,
+  "stiffness_Nm_per_rad": 1000000.0,
+  "damping_Nms_per_rad": 25200.0,
+  "max_velocity_deg_s": 110,
+  "max_velocity_rad_s": 1.92,
+  "torque_needed_Nm": 684,
+  "max_force_Nm": 1000.0,
+  "spec_bound": [
+   "flange M(g) EMERGENCY STOP",
+   5600
+  ]
+ }
+]

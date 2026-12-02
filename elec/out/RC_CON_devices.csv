@@ -1,0 +1,13 @@
+Ref,Type,Location,Qty,Description
+X31,TB_2_5,1,24,Console terminals
+PE31,TB_PE,1,2,Console earth
+S0,ESTOP,D,,Console E-stop
+S1,PB_NO,D,,"DISPATCH left (green, two-hand)"
+S2,PB_NO,D,,"DISPATCH right (green, two-hand)"
+S3,PB_NC,D,,"RIDE STOP (yellow, STOP 1)"
+S4,KEY_2POS,D,,Restraint lock / unlock key
+S5,KEY_2POS,D,,Mode AUTO / MAINT key
+S6,PB_NO,D,,Fault reset (blue)
+H31,LIGHT_24V,D,,Ready to dispatch (green)
+H32,LIGHT_24V,D,,Ride fault (red)
+H33,LIGHT_24V,D,,Restraints locked (white)

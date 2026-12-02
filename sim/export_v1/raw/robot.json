@@ -1,0 +1,1895 @@
+{
+  "Href": "/documents/fdb55a122da594a648094528/w/7a0045c4fa1c9b73bff65e36/e/37ae041be2166f06ce459455?configuration=",
+  "Did": "fdb55a122da594a648094528",
+  "Wvm": "w",
+  "Wvmid": "7a0045c4fa1c9b73bff65e36",
+  "Eid": "37ae041be2166f06ce459455",
+  "Configuration": "",
+  "Joints": [
+    {
+      "Name": "J1 (A1)",
+      "Type": "REVOLUTE",
+      "Id": "MNGcNIQ9toC8jI7ov",
+      "Enabled": true,
+      "Friction": "",
+      "Stiffness": "1e+06",
+      "Damping": "121000",
+      "MinAngle": "-185 deg",
+      "MaxAngle": "185 deg",
+      "Driven": true,
+      "MinVelocity": "",
+      "MaxVelocity": "80",
+      "MaxTorque": "15300",
+      "Feature": {
+        "FeatureType": "mate",
+        "Name": "J1 (A1)",
+        "FeatureId": "MNGcNIQ9toC8jI7ov",
+        "Parameters": [
+          {
+            "NodeId": "MI1m5dtpXjqMOshYs",
+            "ParameterId": "mateType",
+            "Value": "REVOLUTE",
+            "Expression": ""
+          },
+          {
+            "NodeId": "MhXT4WCEmsr/dnXtD",
+            "ParameterId": "mateConnectorsQuery",
+            "Value": null,
+            "Expression": ""
+          },
+          {
+            "NodeId": "MauY8M6WeY8X1s0Tc",
+            "ParameterId": "primaryAxisAlignment",
+            "Value": false,
+            "Expression": ""
+          },
+          {
+            "NodeId": "MeJGERnm+s0z8Qk0O",
+            "ParameterId": "limitsEnabled",
+            "Value": true,
+            "Expression": ""
+          },
+          {
+            "NodeId": "Mr8PEiAIyUGj5J+9m",
+            "ParameterId": "limitAxialZMin",
+            "Value": 0,
+            "Expression": "-185 deg"
+          },
+          {
+            "NodeId": "Msrccrwv+KukHsFEX",
+            "ParameterId": "limitAxialZMax",
+            "Value": 0,
+            "Expression": "185 deg"
+          }
+        ]
+      }
+    },
+    {
+      "Name": "J2 (A2)",
+      "Type": "REVOLUTE",
+      "Id": "MTJRtfzGo/BKCaQXR",
+      "Enabled": true,
+      "Friction": "",
+      "Stiffness": "2.56e+07",
+      "Damping": "643000",
+      "MinAngle": "-40 deg",
+      "MaxAngle": "110 deg",
+      "Driven": true,
+      "MinVelocity": "",
+      "MaxVelocity": "75",
+      "MaxTorque": "49400",
+      "Feature": {
+        "FeatureType": "mate",
+        "Name": "J2 (A2)",
+        "FeatureId": "MTJRtfzGo/BKCaQXR",
+        "Parameters": [
+          {
+            "NodeId": "MSLlmHWP0azqoygvq",
+            "ParameterId": "mateType",
+            "Value": "REVOLUTE",
+            "Expression": ""
+          },
+          {
+            "NodeId": "MavXl8NnJvToQ8zYd",
+            "ParameterId": "mateConnectorsQuery",
+            "Value": null,
+            "Expression": ""
+          },
+          {
+            "NodeId": "MFJTHjvMqeG+Dp/SB",
+            "ParameterId": "primaryAxisAlignment",
+            "Value": false,
+            "Expression": ""
+          },
+          {
+            "NodeId": "M0RdozExEVNmKpgGR",
+            "ParameterId": "limitsEnabled",
+            "Value": true,
+            "Expression": ""
+          },
+          {
+            "NodeId": "MW1vYpApLOxRIwhRS",
+            "ParameterId": "limitAxialZMin",
+            "Value": 0,
+            "Expression": "-40 deg"
+          },
+          {
+            "NodeId": "MVH9Ov4Qf3P+oeGqK",
+            "ParameterId": "limitAxialZMax",
+            "Value": 0,
+            "Expression": "110 deg"
+          }
+        ]
+      }
+    },
+    {
+      "Name": "J3 (A3)",
+      "Type": "REVOLUTE",
+      "Id": "MaqEc9lNkQxCsTBBk",
+      "Enabled": true,
+      "Friction": "",
+      "Stiffness": "1.41e+07",
+      "Damping": "333000",
+      "MinAngle": "-190 deg",
+      "MaxAngle": "54 deg",
+      "Driven": true,
+      "MinVelocity": "",
+      "MaxVelocity": "70",
+      "MaxTorque": "25700",
+      "Feature": {
+        "FeatureType": "mate",
+        "Name": "J3 (A3)",
+        "FeatureId": "MaqEc9lNkQxCsTBBk",
+        "Parameters": [
+          {
+            "NodeId": "MJk0ZvZq5R2JNHk3r",
+            "ParameterId": "mateType",
+            "Value": "REVOLUTE",
+            "Expression": ""
+          },
+          {
+            "NodeId": "Md/L2Dprr532dkXLY",
+            "ParameterId": "mateConnectorsQuery",
+            "Value": null,
+            "Expression": ""
+          },
+          {
+            "NodeId": "M3wT86CS3i5jCM1FJ",
+            "ParameterId": "primaryAxisAlignment",
+            "Value": false,
+            "Expression": ""
+          },
+          {
+            "NodeId": "MLibbqQXByovV6HYi",
+            "ParameterId": "limitsEnabled",
+            "Value": true,
+            "Expression": ""
+          },
+          {
+            "NodeId": "MDXWndx2suOUsPGf8",
+            "ParameterId": "limitAxialZMin",
+            "Value": 0,
+            "Expression": "-190 deg"
+          },
+          {
+            "NodeId": "MTPKazsINUkVsfaqa",
+            "ParameterId": "limitAxialZMax",
+            "Value": 0,
+            "Expression": "54 deg"
+          }
+        ]
+      }
+    },
+    {
+      "Name": "J4 (A4)",
+      "Type": "REVOLUTE",
+      "Id": "MKRWPom2XdtxX7WEU",
+      "Enabled": true,
+      "Friction": "",
+      "Stiffness": "1e+06",
+      "Damping": "25600",
+      "MinAngle": "-350 deg",
+      "MaxAngle": "350 deg",
+      "Driven": true,
+      "MinVelocity": "",
+      "MaxVelocity": "70",
+      "MaxTorque": "900",
+      "Feature": {
+        "FeatureType": "mate",
+        "Name": "J4 (A4)",
+        "FeatureId": "MKRWPom2XdtxX7WEU",
+        "Parameters": [
+          {
+            "NodeId": "M7QRWzJdI28kwd/pG",
+            "ParameterId": "mateType",
+            "Value": "REVOLUTE",
+            "Expression": ""
+          },
+          {
+            "NodeId": "M+0YGj4QucbhkFZvF",
+            "ParameterId": "mateConnectorsQuery",
+            "Value": null,
+            "Expression": ""
+          },
+          {
+            "NodeId": "MWtysJRBeoyCMrmtN",
+            "ParameterId": "primaryAxisAlignment",
+            "Value": false,
+            "Expression": ""
+          },
+          {
+            "NodeId": "MPfmIpiB18YrFtJWW",
+            "ParameterId": "limitsEnabled",
+            "Value": true,
+            "Expression": ""
+          },
+          {
+            "NodeId": "MIyaokOC1ZDAuyP55",
+            "ParameterId": "limitAxialZMin",
+            "Value": 0,
+            "Expression": "-350 deg"
+          },
+          {
+            "NodeId": "MJgcKlr40BzTpU8MD",
+            "ParameterId": "limitAxialZMax",
+            "Value": 0,
+            "Expression": "350 deg"
+          }
+        ]
+      }
+    },
+    {
+      "Name": "J5 (A5)",
+      "Type": "REVOLUTE",
+      "Id": "MBtHF5hMEfwzqIEXu",
+      "Enabled": true,
+      "Friction": "",
+      "Stiffness": "4.15e+06",
+      "Damping": "77300",
+      "MinAngle": "-120 deg",
+      "MaxAngle": "120 deg",
+      "Driven": true,
+      "MinVelocity": "",
+      "MaxVelocity": "70",
+      "MaxTorque": "6700",
+      "Feature": {
+        "FeatureType": "mate",
+        "Name": "J5 (A5)",
+        "FeatureId": "MBtHF5hMEfwzqIEXu",
+        "Parameters": [
+          {
+            "NodeId": "Mt6mmo3zu+uT4kiqX",
+            "ParameterId": "mateType",
+            "Value": "REVOLUTE",
+            "Expression": ""
+          },
+          {
+            "NodeId": "MtaGM+xJ4wkrvlfM7",
+            "ParameterId": "mateConnectorsQuery",
+            "Value": null,
+            "Expression": ""
+          },
+          {
+            "NodeId": "MkrYUB8NAvpqHOAo4",
+            "ParameterId": "primaryAxisAlignment",
+            "Value": false,
+            "Expression": ""
+          },
+          {
+            "NodeId": "M51aFZZUhYB5baV7F",
+            "ParameterId": "limitsEnabled",
+            "Value": true,
+            "Expression": ""
+          },
+          {
+            "NodeId": "Md32XPmlOMUTgI7ZI",
+            "ParameterId": "limitAxialZMin",
+            "Value": 0,
+            "Expression": "-120 deg"
+          },
+          {
+            "NodeId": "MSQITEja/hU/7pc7R",
+            "ParameterId": "limitAxialZMax",
+            "Value": 0,
+            "Expression": "120 deg"
+          }
+        ]
+      }
+    },
+    {
+      "Name": "J6 (A6)",
+      "Type": "REVOLUTE",
+      "Id": "MInufg9uQUIgo8d9Y",
+      "Enabled": true,
+      "Friction": "",
+      "Stiffness": "1e+06",
+      "Damping": "25200",
+      "MinAngle": "-350 deg",
+      "MaxAngle": "350 deg",
+      "Driven": true,
+      "MinVelocity": "",
+      "MaxVelocity": "110",
+      "MaxTorque": "1000",
+      "Feature": {
+        "FeatureType": "mate",
+        "Name": "J6 (A6)",
+        "FeatureId": "MInufg9uQUIgo8d9Y",
+        "Parameters": [
+          {
+            "NodeId": "M3CEjhPT+QUxzvWt3",
+            "ParameterId": "mateType",
+            "Value": "REVOLUTE",
+            "Expression": ""
+          },
+          {
+            "NodeId": "MzuKeU1P2puYvff9m",
+            "ParameterId": "mateConnectorsQuery",
+            "Value": null,
+            "Expression": ""
+          },
+          {
+            "NodeId": "MOtx4ZEnlV+djEFJx",
+            "ParameterId": "primaryAxisAlignment",
+            "Value": false,
+            "Expression": ""
+          },
+          {
+            "NodeId": "McL75KpYsqWAwrCzw",
+            "ParameterId": "limitsEnabled",
+            "Value": true,
+            "Expression": ""
+          },
+          {
+            "NodeId": "M9vwuwiFFaAYVl3qk",
+            "ParameterId": "limitAxialZMin",
+            "Value": 0,
+            "Expression": "-350 deg"
+          },
+          {
+            "NodeId": "MN6nVA/ZNMPcI/9x5",
+            "ParameterId": "limitAxialZMax",
+            "Value": 0,
+            "Expression": "350 deg"
+          }
+        ]
+      }
+    }
+  ],
+  "RestPositions": [
+    {
+      "Id": "—",
+      "Name": "— None —",
+      "Enabled": true
+    }
+  ],
+  "FixedInstances": [
+    {
+      "Id": "M2B77Icx0sXtqCiu2",
+      "Name": "RC-SIM BASE - foundation, pedestal, KUKA A0 base frame \u003c1\u003e",
+      "FastenedToGround": true
+    }
+  ],
+  "ReferencePoints": [],
+  "Overrides": {
+    "JointEnabled": {},
+    "JointFriction": {},
+    "JointStiffness": {
+      "MBtHF5hMEfwzqIEXu": 4150000,
+      "MInufg9uQUIgo8d9Y": 1000000,
+      "MKRWPom2XdtxX7WEU": 1000000,
+      "MNGcNIQ9toC8jI7ov": 1000000,
+      "MTJRtfzGo/BKCaQXR": 25600000,
+      "MaqEc9lNkQxCsTBBk": 14100000
+    },
+    "JointDamping": {
+      "MBtHF5hMEfwzqIEXu": 77300,
+      "MInufg9uQUIgo8d9Y": 25200,
+      "MKRWPom2XdtxX7WEU": 25600,
+      "MNGcNIQ9toC8jI7ov": 121000,
+      "MTJRtfzGo/BKCaQXR": 643000,
+      "MaqEc9lNkQxCsTBBk": 333000
+    },
+    "JointDriven": {},
+    "JointMinVelocity": {},
+    "JointMaxVelocity": {
+      "MBtHF5hMEfwzqIEXu": 70,
+      "MInufg9uQUIgo8d9Y": 110,
+      "MKRWPom2XdtxX7WEU": 70,
+      "MNGcNIQ9toC8jI7ov": 80,
+      "MTJRtfzGo/BKCaQXR": 75,
+      "MaqEc9lNkQxCsTBBk": 70
+    },
+    "JointMaxTorque": {
+      "MBtHF5hMEfwzqIEXu": 6700,
+      "MInufg9uQUIgo8d9Y": 1000,
+      "MKRWPom2XdtxX7WEU": 900,
+      "MNGcNIQ9toC8jI7ov": 15300,
+      "MTJRtfzGo/BKCaQXR": 49400,
+      "MaqEc9lNkQxCsTBBk": 25700
+    },
+    "RestPositionSelected": "",
+    "FixedInstanceFastenToGround": {},
+    "ReferencePointEnabled": {}
+  },
+  "BTAssemblyDefinitionInfo": {
+    "RootAssembly": {
+      "Occurrences": [
+        {
+          "Fixed": true,
+          "Hidden": false,
+          "Transform": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "Path": [
+            "M2B77Icx0sXtqCiu2"
+          ]
+        },
+        {
+          "Fixed": false,
+          "Hidden": false,
+          "Transform": [
+            1.000000000000015,
+            4.871103520542874e-15,
+            -6.036837696399289e-15,
+            7.840950111415168e-15,
+            8.368306048112117e-15,
+            1.0000000000000175,
+            1.27675647831893e-15,
+            -3.552713678800501e-15,
+            -3.0253577421035516e-15,
+            3.434752482434078e-16,
+            1.0000000000000115,
+            -1.2212453270876722e-14,
+            0,
+            0,
+            0,
+            1
+          ],
+          "Path": [
+            "M5h7IDmsrFKJHxawc"
+          ]
+        },
+        {
+          "Fixed": false,
+          "Hidden": false,
+          "Transform": [
+            1.0000000000000175,
+            5.10702591327572e-15,
+            -5.412337245047638e-15,
+            5.329070518200751e-15,
+            8.715250743307479e-15,
+            1.0000000000000178,
+            3.885780586188048e-16,
+            -2.220446049250313e-15,
+            -2.7755575615628914e-15,
+            1.0408340855860843e-17,
+            1.0000000000000122,
+            -1.3322676295501878e-14,
+            0,
+            0,
+            0,
+            1
+          ],
+          "Path": [
+            "M93iLl1d0V/6DyixK"
+          ]
+        },
+        {
+          "Fixed": false,
+          "Hidden": false,
+          "Transform": [
+            1,
+            4.304102116977517e-15,
+            6.123233995736769e-17,
+            -1.9390245855569015e-15,
+            -4.304102116977517e-15,
+            1,
+            -4.857225732734975e-16,
+            6.922887323296951e-15,
+            -6.123233995736787e-17,
+            4.857225732734972e-16,
+            1,
+            2.6645352591003757e-14,
+            0,
+            0,
+            0,
+            1
+          ],
+          "Path": [
+            "MAOG461DA+ORkWs/H"
+          ]
+        },
+        {
+          "Fixed": false,
+          "Hidden": false,
+          "Transform": [
+            1.0000000000000027,
+            4.218607678436127e-15,
+            -2.0261570199409075e-15,
+            1.3877787807814423e-15,
+            1.980223214804783e-16,
+            1.0000000000000067,
+            3.663041613910347e-16,
+            2.7590250847460786e-15,
+            -1.082467449009529e-15,
+            4.857225732735005e-16,
+            1.0000000000000027,
+            2.1510571102112408e-14,
+            0,
+            0,
+            0,
+            1
+          ],
+          "Path": [
+            "MjYQfGwkfNAnojh5a"
+          ]
+        },
+        {
+          "Fixed": false,
+          "Hidden": false,
+          "Transform": [
+            1.000000000000017,
+            4.304102116977594e-15,
+            -5.162537064506978e-15,
+            5.329070518200751e-15,
+            8.540498454016172e-15,
+            1.000000000000018,
+            8.693186625110629e-16,
+            -3.1953993879922677e-15,
+            -2.6645352591003757e-15,
+            4.85722573273506e-16,
+            1.0000000000000124,
+            -1.2656542480726785e-14,
+            0,
+            0,
+            0,
+            1
+          ],
+          "Path": [
+            "MlthDLMRoKlI/UMqA"
+          ]
+        },
+        {
+          "Fixed": false,
+          "Hidden": false,
+          "Transform": [
+            1.000000000000014,
+            5.051514762044462e-15,
+            -6.068062718966871e-15,
+            8.618106228652778e-15,
+            8.396061623727746e-15,
+            1.000000000000019,
+            1.27675647831893e-15,
+            -3.552713678800501e-15,
+            -3.0548480411951573e-15,
+            3.7795287732844685e-16,
+            1.000000000000011,
+            -1.2434497875801753e-14,
+            0,
+            0,
+            0,
+            1
+          ],
+          "Path": [
+            "MsMhgga/e2X7lwbjK"
+          ]
+        }
+      ],
+      "Patterns": [],
+      "Features": [
+        {
+          "Id": "MNGcNIQ9toC8jI7ov",
+          "Suppressed": false,
+          "FeatureType": "mate",
+          "FeatureData": {
+            "Name": "J1 (A1)",
+            "MateType": "REVOLUTE",
+            "MateConnectorCS": null,
+            "Occurrence": null,
+            "Occurrences": null,
+            "MatedEntities": [
+              {
+                "MatedOccurrence": [
+                  "MAOG461DA+ORkWs/H"
+                ],
+                "MatedCS": {
+                  "Origin": [
+                    0,
+                    0,
+                    1.75
+                  ],
+                  "XAxis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "YAxis": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "ZAxis": [
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              },
+              {
+                "MatedOccurrence": [
+                  "M2B77Icx0sXtqCiu2"
+                ],
+                "MatedCS": {
+                  "Origin": [
+                    0,
+                    0,
+                    1.75
+                  ],
+                  "XAxis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "YAxis": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "ZAxis": [
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              }
+            ],
+            "MateLimits": {
+              "LimitAxialZMax": 3.2288592,
+              "LimitAxialZMin": -3.2288592,
+              "LimitZMax": null,
+              "LimitZMin": null
+            }
+          }
+        },
+        {
+          "Id": "MTJRtfzGo/BKCaQXR",
+          "Suppressed": false,
+          "FeatureType": "mate",
+          "FeatureData": {
+            "Name": "J2 (A2)",
+            "MateType": "REVOLUTE",
+            "MateConnectorCS": null,
+            "Occurrence": null,
+            "Occurrences": null,
+            "MatedEntities": [
+              {
+                "MatedOccurrence": [
+                  "MjYQfGwkfNAnojh5a"
+                ],
+                "MatedCS": {
+                  "Origin": [
+                    0.5,
+                    0,
+                    2.245
+                  ],
+                  "XAxis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "YAxis": [
+                    0,
+                    0,
+                    -1
+                  ],
+                  "ZAxis": [
+                    0,
+                    1,
+                    0
+                  ]
+                }
+              },
+              {
+                "MatedOccurrence": [
+                  "MAOG461DA+ORkWs/H"
+                ],
+                "MatedCS": {
+                  "Origin": [
+                    0.5,
+                    0,
+                    2.245
+                  ],
+                  "XAxis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "YAxis": [
+                    0,
+                    0,
+                    -1
+                  ],
+                  "ZAxis": [
+                    0,
+                    1,
+                    0
+                  ]
+                }
+              }
+            ],
+            "MateLimits": {
+              "LimitAxialZMax": 1.9198622,
+              "LimitAxialZMin": -0.6981317,
+              "LimitZMax": null,
+              "LimitZMin": null
+            }
+          }
+        },
+        {
+          "Id": "MaqEc9lNkQxCsTBBk",
+          "Suppressed": false,
+          "FeatureType": "mate",
+          "FeatureData": {
+            "Name": "J3 (A3)",
+            "MateType": "REVOLUTE",
+            "MateConnectorCS": null,
+            "Occurrence": null,
+            "Occurrences": null,
+            "MatedEntities": [
+              {
+                "MatedOccurrence": [
+                  "MlthDLMRoKlI/UMqA"
+                ],
+                "MatedCS": {
+                  "Origin": [
+                    0.5,
+                    0,
+                    3.545
+                  ],
+                  "XAxis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "YAxis": [
+                    0,
+                    0,
+                    -1
+                  ],
+                  "ZAxis": [
+                    0,
+                    1,
+                    0
+                  ]
+                }
+              },
+              {
+                "MatedOccurrence": [
+                  "MjYQfGwkfNAnojh5a"
+                ],
+                "MatedCS": {
+                  "Origin": [
+                    0.5,
+                    0,
+                    3.545
+                  ],
+                  "XAxis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "YAxis": [
+                    0,
+                    0,
+                    -1
+                  ],
+                  "ZAxis": [
+                    0,
+                    1,
+                    0
+                  ]
+                }
+              }
+            ],
+            "MateLimits": {
+              "LimitAxialZMax": 0.9424778,
+              "LimitAxialZMin": -3.3161256,
+              "LimitZMax": null,
+              "LimitZMin": null
+            }
+          }
+        },
+        {
+          "Id": "MKRWPom2XdtxX7WEU",
+          "Suppressed": false,
+          "FeatureType": "mate",
+          "FeatureData": {
+            "Name": "J4 (A4)",
+            "MateType": "REVOLUTE",
+            "MateConnectorCS": null,
+            "Occurrence": null,
+            "Occurrences": null,
+            "MatedEntities": [
+              {
+                "MatedOccurrence": [
+                  "M93iLl1d0V/6DyixK"
+                ],
+                "MatedCS": {
+                  "Origin": [
+                    0.75,
+                    0,
+                    3.49
+                  ],
+                  "XAxis": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "YAxis": [
+                    0,
+                    0,
+                    1
+                  ],
+                  "ZAxis": [
+                    1,
+                    0,
+                    0
+                  ]
+                }
+              },
+              {
+                "MatedOccurrence": [
+                  "MlthDLMRoKlI/UMqA"
+                ],
+                "MatedCS": {
+                  "Origin": [
+                    0.75,
+                    0,
+                    3.49
+                  ],
+                  "XAxis": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "YAxis": [
+                    0,
+                    0,
+                    1
+                  ],
+                  "ZAxis": [
+                    1,
+                    0,
+                    0
+                  ]
+                }
+              }
+            ],
+            "MateLimits": {
+              "LimitAxialZMax": 6.1086526,
+              "LimitAxialZMin": -6.1086526,
+              "LimitZMax": null,
+              "LimitZMin": null
+            }
+          }
+        },
+        {
+          "Id": "MBtHF5hMEfwzqIEXu",
+          "Suppressed": false,
+          "FeatureType": "mate",
+          "FeatureData": {
+            "Name": "J5 (A5)",
+            "MateType": "REVOLUTE",
+            "MateConnectorCS": null,
+            "Occurrence": null,
+            "Occurrences": null,
+            "MatedEntities": [
+              {
+                "MatedOccurrence": [
+                  "M5h7IDmsrFKJHxawc"
+                ],
+                "MatedCS": {
+                  "Origin": [
+                    1.525,
+                    0,
+                    3.49
+                  ],
+                  "XAxis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "YAxis": [
+                    0,
+                    0,
+                    -1
+                  ],
+                  "ZAxis": [
+                    0,
+                    1,
+                    0
+                  ]
+                }
+              },
+              {
+                "MatedOccurrence": [
+                  "M93iLl1d0V/6DyixK"
+                ],
+                "MatedCS": {
+                  "Origin": [
+                    1.525,
+                    0,
+                    3.49
+                  ],
+                  "XAxis": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "YAxis": [
+                    0,
+                    0,
+                    -1
+                  ],
+                  "ZAxis": [
+                    0,
+                    1,
+                    0
+                  ]
+                }
+              }
+            ],
+            "MateLimits": {
+              "LimitAxialZMax": 2.0943952,
+              "LimitAxialZMin": -2.0943952,
+              "LimitZMax": null,
+              "LimitZMin": null
+            }
+          }
+        },
+        {
+          "Id": "MInufg9uQUIgo8d9Y",
+          "Suppressed": false,
+          "FeatureType": "mate",
+          "FeatureData": {
+            "Name": "J6 (A6)",
+            "MateType": "REVOLUTE",
+            "MateConnectorCS": null,
+            "Occurrence": null,
+            "Occurrences": null,
+            "MatedEntities": [
+              {
+                "MatedOccurrence": [
+                  "MsMhgga/e2X7lwbjK"
+                ],
+                "MatedCS": {
+                  "Origin": [
+                    1.7,
+                    0,
+                    3.49
+                  ],
+                  "XAxis": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "YAxis": [
+                    0,
+                    0,
+                    1
+                  ],
+                  "ZAxis": [
+                    1,
+                    0,
+                    0
+                  ]
+                }
+              },
+              {
+                "MatedOccurrence": [
+                  "M5h7IDmsrFKJHxawc"
+                ],
+                "MatedCS": {
+                  "Origin": [
+                    1.7,
+                    0,
+                    3.49
+                  ],
+                  "XAxis": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "YAxis": [
+                    0,
+                    0,
+                    1
+                  ],
+                  "ZAxis": [
+                    1,
+                    0,
+                    0
+                  ]
+                }
+              }
+            ],
+            "MateLimits": {
+              "LimitAxialZMax": 6.1086526,
+              "LimitAxialZMin": -6.1086526,
+              "LimitZMax": null,
+              "LimitZMin": null
+            }
+          }
+        }
+      ],
+      "Instances": [
+        {
+          "Type": "Part",
+          "Id": "M2B77Icx0sXtqCiu2",
+          "IsStandardContent": false,
+          "Name": "RC-SIM BASE - foundation, pedestal, KUKA A0 base frame \u003c1\u003e",
+          "Suppressed": false,
+          "PartId": "Rc5D",
+          "FullConfiguration": "default",
+          "Configuration": "default",
+          "DocumentId": "fdb55a122da594a648094528",
+          "DocumentMicroversion": "24a519fc689176782dbc6676",
+          "DocumentVersion": "",
+          "ElementId": "5d13fdac324787eceb75e50d"
+        },
+        {
+          "Type": "Part",
+          "Id": "MAOG461DA+ORkWs/H",
+          "IsStandardContent": false,
+          "Name": "RC-SIM L1 - KUKA A1 rotating column \u003c1\u003e",
+          "Suppressed": false,
+          "PartId": "Rd5D",
+          "FullConfiguration": "default",
+          "Configuration": "default",
+          "DocumentId": "fdb55a122da594a648094528",
+          "DocumentMicroversion": "24a519fc689176782dbc6676",
+          "DocumentVersion": "",
+          "ElementId": "5d13fdac324787eceb75e50d"
+        },
+        {
+          "Type": "Part",
+          "Id": "MjYQfGwkfNAnojh5a",
+          "IsStandardContent": false,
+          "Name": "RC-SIM L2 - KUKA A2 link arm \u003c1\u003e",
+          "Suppressed": false,
+          "PartId": "Re5D",
+          "FullConfiguration": "default",
+          "Configuration": "default",
+          "DocumentId": "fdb55a122da594a648094528",
+          "DocumentMicroversion": "24a519fc689176782dbc6676",
+          "DocumentVersion": "",
+          "ElementId": "5d13fdac324787eceb75e50d"
+        },
+        {
+          "Type": "Part",
+          "Id": "MlthDLMRoKlI/UMqA",
+          "IsStandardContent": false,
+          "Name": "RC-SIM L3 - KUKA A3 arm \u003c1\u003e",
+          "Suppressed": false,
+          "PartId": "Rf5D",
+          "FullConfiguration": "default",
+          "Configuration": "default",
+          "DocumentId": "fdb55a122da594a648094528",
+          "DocumentMicroversion": "24a519fc689176782dbc6676",
+          "DocumentVersion": "",
+          "ElementId": "5d13fdac324787eceb75e50d"
+        },
+        {
+          "Type": "Part",
+          "Id": "M93iLl1d0V/6DyixK",
+          "IsStandardContent": false,
+          "Name": "RC-SIM L4 - KUKA A4 forearm \u003c1\u003e",
+          "Suppressed": false,
+          "PartId": "Rg5D",
+          "FullConfiguration": "default",
+          "Configuration": "default",
+          "DocumentId": "fdb55a122da594a648094528",
+          "DocumentMicroversion": "24a519fc689176782dbc6676",
+          "DocumentVersion": "",
+          "ElementId": "5d13fdac324787eceb75e50d"
+        },
+        {
+          "Type": "Part",
+          "Id": "M5h7IDmsrFKJHxawc",
+          "IsStandardContent": false,
+          "Name": "RC-SIM L5 - KUKA A5 in-line wrist \u003c1\u003e",
+          "Suppressed": false,
+          "PartId": "Rh5D",
+          "FullConfiguration": "default",
+          "Configuration": "default",
+          "DocumentId": "fdb55a122da594a648094528",
+          "DocumentMicroversion": "24a519fc689176782dbc6676",
+          "DocumentVersion": "",
+          "ElementId": "5d13fdac324787eceb75e50d"
+        },
+        {
+          "Type": "Part",
+          "Id": "MsMhgga/e2X7lwbjK",
+          "IsStandardContent": false,
+          "Name": "RC-SIM L6 - KUKA A6 flange, gondola, 2 riders \u003c1\u003e",
+          "Suppressed": false,
+          "PartId": "Ri5D",
+          "FullConfiguration": "default",
+          "Configuration": "default",
+          "DocumentId": "fdb55a122da594a648094528",
+          "DocumentMicroversion": "24a519fc689176782dbc6676",
+          "DocumentVersion": "",
+          "ElementId": "5d13fdac324787eceb75e50d"
+        }
+      ],
+      "FullConfiguration": "default",
+      "Configuration": "default",
+      "DocumentId": "fdb55a122da594a648094528",
+      "ElementId": "37ae041be2166f06ce459455",
+      "DocumentMicroversion": "24a519fc689176782dbc6676",
+      "DocumentVersion": ""
+    },
+    "SubAssemblies": [],
+    "Parts": [
+      {
+        "IsStandardContent": false,
+        "PartId": "Ri5D",
+        "BodyType": "composite",
+        "FullConfiguration": "default",
+        "Configuration": "default",
+        "DocumentId": "fdb55a122da594a648094528",
+        "DocumentMicroversion": "24a519fc689176782dbc6676",
+        "DocumentVersion": "",
+        "ElementId": "5d13fdac324787eceb75e50d",
+        "MateConnectors": [
+          {
+            "FeatureId": "Fp0lVVk8PGojNV0_240.mcC6",
+            "MateConnectorCS": {
+              "Origin": [
+                1.7,
+                0,
+                3.49
+              ],
+              "XAxis": [
+                0,
+                1,
+                0
+              ],
+              "YAxis": [
+                0,
+                0,
+                1
+              ],
+              "ZAxis": [
+                1,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "FeatureId": "Fp0lVVk8PGojNV0_240.mcFlange",
+            "MateConnectorCS": {
+              "Origin": [
+                1.815,
+                0,
+                3.49
+              ],
+              "XAxis": [
+                0,
+                1,
+                0
+              ],
+              "YAxis": [
+                0,
+                0,
+                1
+              ],
+              "ZAxis": [
+                1,
+                0,
+                0
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "IsStandardContent": false,
+        "PartId": "Rg5D",
+        "BodyType": "composite",
+        "FullConfiguration": "default",
+        "Configuration": "default",
+        "DocumentId": "fdb55a122da594a648094528",
+        "DocumentMicroversion": "24a519fc689176782dbc6676",
+        "DocumentVersion": "",
+        "ElementId": "5d13fdac324787eceb75e50d",
+        "MateConnectors": [
+          {
+            "FeatureId": "Fp0lVVk8PGojNV0_240.mcP5",
+            "MateConnectorCS": {
+              "Origin": [
+                1.525,
+                0,
+                3.49
+              ],
+              "XAxis": [
+                1,
+                0,
+                0
+              ],
+              "YAxis": [
+                0,
+                0,
+                -1
+              ],
+              "ZAxis": [
+                0,
+                1,
+                0
+              ]
+            }
+          },
+          {
+            "FeatureId": "Fp0lVVk8PGojNV0_240.mcC4",
+            "MateConnectorCS": {
+              "Origin": [
+                0.75,
+                0,
+                3.49
+              ],
+              "XAxis": [
+                0,
+                1,
+                0
+              ],
+              "YAxis": [
+                0,
+                0,
+                1
+              ],
+              "ZAxis": [
+                1,
+                0,
+                0
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "IsStandardContent": false,
+        "PartId": "Rh5D",
+        "BodyType": "composite",
+        "FullConfiguration": "default",
+        "Configuration": "default",
+        "DocumentId": "fdb55a122da594a648094528",
+        "DocumentMicroversion": "24a519fc689176782dbc6676",
+        "DocumentVersion": "",
+        "ElementId": "5d13fdac324787eceb75e50d",
+        "MateConnectors": [
+          {
+            "FeatureId": "Fp0lVVk8PGojNV0_240.mcC5",
+            "MateConnectorCS": {
+              "Origin": [
+                1.525,
+                0,
+                3.49
+              ],
+              "XAxis": [
+                1,
+                0,
+                0
+              ],
+              "YAxis": [
+                0,
+                0,
+                -1
+              ],
+              "ZAxis": [
+                0,
+                1,
+                0
+              ]
+            }
+          },
+          {
+            "FeatureId": "Fp0lVVk8PGojNV0_240.mcP6",
+            "MateConnectorCS": {
+              "Origin": [
+                1.7,
+                0,
+                3.49
+              ],
+              "XAxis": [
+                0,
+                1,
+                0
+              ],
+              "YAxis": [
+                0,
+                0,
+                1
+              ],
+              "ZAxis": [
+                1,
+                0,
+                0
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "IsStandardContent": false,
+        "PartId": "Re5D",
+        "BodyType": "composite",
+        "FullConfiguration": "default",
+        "Configuration": "default",
+        "DocumentId": "fdb55a122da594a648094528",
+        "DocumentMicroversion": "24a519fc689176782dbc6676",
+        "DocumentVersion": "",
+        "ElementId": "5d13fdac324787eceb75e50d",
+        "MateConnectors": [
+          {
+            "FeatureId": "Fp0lVVk8PGojNV0_240.mcP3",
+            "MateConnectorCS": {
+              "Origin": [
+                0.5,
+                0,
+                3.545
+              ],
+              "XAxis": [
+                1,
+                0,
+                0
+              ],
+              "YAxis": [
+                0,
+                0,
+                -1
+              ],
+              "ZAxis": [
+                0,
+                1,
+                0
+              ]
+            }
+          },
+          {
+            "FeatureId": "Fp0lVVk8PGojNV0_240.mcC2",
+            "MateConnectorCS": {
+              "Origin": [
+                0.5,
+                0,
+                2.245
+              ],
+              "XAxis": [
+                1,
+                0,
+                0
+              ],
+              "YAxis": [
+                0,
+                0,
+                -1
+              ],
+              "ZAxis": [
+                0,
+                1,
+                0
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "IsStandardContent": false,
+        "PartId": "Rf5D",
+        "BodyType": "composite",
+        "FullConfiguration": "default",
+        "Configuration": "default",
+        "DocumentId": "fdb55a122da594a648094528",
+        "DocumentMicroversion": "24a519fc689176782dbc6676",
+        "DocumentVersion": "",
+        "ElementId": "5d13fdac324787eceb75e50d",
+        "MateConnectors": [
+          {
+            "FeatureId": "Fp0lVVk8PGojNV0_240.mcP4",
+            "MateConnectorCS": {
+              "Origin": [
+                0.75,
+                0,
+                3.49
+              ],
+              "XAxis": [
+                0,
+                1,
+                0
+              ],
+              "YAxis": [
+                0,
+                0,
+                1
+              ],
+              "ZAxis": [
+                1,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "FeatureId": "Fp0lVVk8PGojNV0_240.mcC3",
+            "MateConnectorCS": {
+              "Origin": [
+                0.5,
+                0,
+                3.545
+              ],
+              "XAxis": [
+                1,
+                0,
+                0
+              ],
+              "YAxis": [
+                0,
+                0,
+                -1
+              ],
+              "ZAxis": [
+                0,
+                1,
+                0
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "IsStandardContent": false,
+        "PartId": "Rc5D",
+        "BodyType": "composite",
+        "FullConfiguration": "default",
+        "Configuration": "default",
+        "DocumentId": "fdb55a122da594a648094528",
+        "DocumentMicroversion": "24a519fc689176782dbc6676",
+        "DocumentVersion": "",
+        "ElementId": "5d13fdac324787eceb75e50d",
+        "MateConnectors": [
+          {
+            "FeatureId": "Fp0lVVk8PGojNV0_240.mcWorld",
+            "MateConnectorCS": {
+              "Origin": [
+                0,
+                0,
+                0
+              ],
+              "XAxis": [
+                1,
+                0,
+                0
+              ],
+              "YAxis": [
+                0,
+                1,
+                0
+              ],
+              "ZAxis": [
+                0,
+                0,
+                1
+              ]
+            }
+          },
+          {
+            "FeatureId": "Fp0lVVk8PGojNV0_240.mcP1",
+            "MateConnectorCS": {
+              "Origin": [
+                0,
+                0,
+                1.75
+              ],
+              "XAxis": [
+                1,
+                0,
+                0
+              ],
+              "YAxis": [
+                0,
+                1,
+                0
+              ],
+              "ZAxis": [
+                0,
+                0,
+                1
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "IsStandardContent": false,
+        "PartId": "Rd5D",
+        "BodyType": "composite",
+        "FullConfiguration": "default",
+        "Configuration": "default",
+        "DocumentId": "fdb55a122da594a648094528",
+        "DocumentMicroversion": "24a519fc689176782dbc6676",
+        "DocumentVersion": "",
+        "ElementId": "5d13fdac324787eceb75e50d",
+        "MateConnectors": [
+          {
+            "FeatureId": "Fp0lVVk8PGojNV0_240.mcP2",
+            "MateConnectorCS": {
+              "Origin": [
+                0.5,
+                0,
+                2.245
+              ],
+              "XAxis": [
+                1,
+                0,
+                0
+              ],
+              "YAxis": [
+                0,
+                0,
+                -1
+              ],
+              "ZAxis": [
+                0,
+                1,
+                0
+              ]
+            }
+          },
+          {
+            "FeatureId": "Fp0lVVk8PGojNV0_240.mcC1",
+            "MateConnectorCS": {
+              "Origin": [
+                0,
+                0,
+                1.75
+              ],
+              "XAxis": [
+                1,
+                0,
+                0
+              ],
+              "YAxis": [
+                0,
+                1,
+                0
+              ],
+              "ZAxis": [
+                0,
+                0,
+                1
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "PartStudioFeatures": []
+  },
+  "BTAssemblyFeatureListResponse1174": {
+    "SourceMicroversion": "24a519fc689176782dbc6676",
+    "FeatureStates": {
+      "MBtHF5hMEfwzqIEXu": {
+        "FeatureStatus": "OK",
+        "Inactive": false
+      },
+      "MInufg9uQUIgo8d9Y": {
+        "FeatureStatus": "OK",
+        "Inactive": false
+      },
+      "MKRWPom2XdtxX7WEU": {
+        "FeatureStatus": "OK",
+        "Inactive": false
+      },
+      "MNGcNIQ9toC8jI7ov": {
+        "FeatureStatus": "OK",
+        "Inactive": false
+      },
+      "MTJRtfzGo/BKCaQXR": {
+        "FeatureStatus": "OK",
+        "Inactive": false
+      },
+      "MaqEc9lNkQxCsTBBk": {
+        "FeatureStatus": "OK",
+        "Inactive": false
+      }
+    },
+    "Features": [
+      {
+        "FeatureType": "mate",
+        "Name": "J1 (A1)",
+        "FeatureId": "MNGcNIQ9toC8jI7ov",
+        "Parameters": [
+          {
+            "NodeId": "MI1m5dtpXjqMOshYs",
+            "ParameterId": "mateType",
+            "Value": "REVOLUTE",
+            "Expression": ""
+          },
+          {
+            "NodeId": "MhXT4WCEmsr/dnXtD",
+            "ParameterId": "mateConnectorsQuery",
+            "Value": null,
+            "Expression": ""
+          },
+          {
+            "NodeId": "MauY8M6WeY8X1s0Tc",
+            "ParameterId": "primaryAxisAlignment",
+            "Value": false,
+            "Expression": ""
+          },
+          {
+            "NodeId": "MeJGERnm+s0z8Qk0O",
+            "ParameterId": "limitsEnabled",
+            "Value": true,
+            "Expression": ""
+          },
+          {
+            "NodeId": "Mr8PEiAIyUGj5J+9m",
+            "ParameterId": "limitAxialZMin",
+            "Value": 0,
+            "Expression": "-185 deg"
+          },
+          {
+            "NodeId": "Msrccrwv+KukHsFEX",
+            "ParameterId": "limitAxialZMax",
+            "Value": 0,
+            "Expression": "185 deg"
+          }
+        ]
+      },
+      {
+        "FeatureType": "mate",
+        "Name": "J2 (A2)",
+        "FeatureId": "MTJRtfzGo/BKCaQXR",
+        "Parameters": [
+          {
+            "NodeId": "MSLlmHWP0azqoygvq",
+            "ParameterId": "mateType",
+            "Value": "REVOLUTE",
+            "Expression": ""
+          },
+          {
+            "NodeId": "MavXl8NnJvToQ8zYd",
+            "ParameterId": "mateConnectorsQuery",
+            "Value": null,
+            "Expression": ""
+          },
+          {
+            "NodeId": "MFJTHjvMqeG+Dp/SB",
+            "ParameterId": "primaryAxisAlignment",
+            "Value": false,
+            "Expression": ""
+          },
+          {
+            "NodeId": "M0RdozExEVNmKpgGR",
+            "ParameterId": "limitsEnabled",
+            "Value": true,
+            "Expression": ""
+          },
+          {
+            "NodeId": "MW1vYpApLOxRIwhRS",
+            "ParameterId": "limitAxialZMin",
+            "Value": 0,
+            "Expression": "-40 deg"
+          },
+          {
+            "NodeId": "MVH9Ov4Qf3P+oeGqK",
+            "ParameterId": "limitAxialZMax",
+            "Value": 0,
+            "Expression": "110 deg"
+          }
+        ]
+      },
+      {
+        "FeatureType": "mate",
+        "Name": "J3 (A3)",
+        "FeatureId": "MaqEc9lNkQxCsTBBk",
+        "Parameters": [
+          {
+            "NodeId": "MJk0ZvZq5R2JNHk3r",
+            "ParameterId": "mateType",
+            "Value": "REVOLUTE",
+            "Expression": ""
+          },
+          {
+            "NodeId": "Md/L2Dprr532dkXLY",
+            "ParameterId": "mateConnectorsQuery",
+            "Value": null,
+            "Expression": ""
+          },
+          {
+            "NodeId": "M3wT86CS3i5jCM1FJ",
+            "ParameterId": "primaryAxisAlignment",
+            "Value": false,
+            "Expression": ""
+          },
+          {
+            "NodeId": "MLibbqQXByovV6HYi",
+            "ParameterId": "limitsEnabled",
+            "Value": true,
+            "Expression": ""
+          },
+          {
+            "NodeId": "MDXWndx2suOUsPGf8",
+            "ParameterId": "limitAxialZMin",
+            "Value": 0,
+            "Expression": "-190 deg"
+          },
+          {
+            "NodeId": "MTPKazsINUkVsfaqa",
+            "ParameterId": "limitAxialZMax",
+            "Value": 0,
+            "Expression": "54 deg"
+          }
+        ]
+      },
+      {
+        "FeatureType": "mate",
+        "Name": "J4 (A4)",
+        "FeatureId": "MKRWPom2XdtxX7WEU",
+        "Parameters": [
+          {
+            "NodeId": "M7QRWzJdI28kwd/pG",
+            "ParameterId": "mateType",
+            "Value": "REVOLUTE",
+            "Expression": ""
+          },
+          {
+            "NodeId": "M+0YGj4QucbhkFZvF",
+            "ParameterId": "mateConnectorsQuery",
+            "Value": null,
+            "Expression": ""
+          },
+          {
+            "NodeId": "MWtysJRBeoyCMrmtN",
+            "ParameterId": "primaryAxisAlignment",
+            "Value": false,
+            "Expression": ""
+          },
+          {
+            "NodeId": "MPfmIpiB18YrFtJWW",
+            "ParameterId": "limitsEnabled",
+            "Value": true,
+            "Expression": ""
+          },
+          {
+            "NodeId": "MIyaokOC1ZDAuyP55",
+            "ParameterId": "limitAxialZMin",
+            "Value": 0,
+            "Expression": "-350 deg"
+          },
+          {
+            "NodeId": "MJgcKlr40BzTpU8MD",
+            "ParameterId": "limitAxialZMax",
+            "Value": 0,
+            "Expression": "350 deg"
+          }
+        ]
+      },
+      {
+        "FeatureType": "mate",
+        "Name": "J5 (A5)",
+        "FeatureId": "MBtHF5hMEfwzqIEXu",
+        "Parameters": [
+          {
+            "NodeId": "Mt6mmo3zu+uT4kiqX",
+            "ParameterId": "mateType",
+            "Value": "REVOLUTE",
+            "Expression": ""
+          },
+          {
+            "NodeId": "MtaGM+xJ4wkrvlfM7",
+            "ParameterId": "mateConnectorsQuery",
+            "Value": null,
+            "Expression": ""
+          },
+          {
+            "NodeId": "MkrYUB8NAvpqHOAo4",
+            "ParameterId": "primaryAxisAlignment",
+            "Value": false,
+            "Expression": ""
+          },
+          {
+            "NodeId": "M51aFZZUhYB5baV7F",
+            "ParameterId": "limitsEnabled",
+            "Value": true,
+            "Expression": ""
+          },
+          {
+            "NodeId": "Md32XPmlOMUTgI7ZI",
+            "ParameterId": "limitAxialZMin",
+            "Value": 0,
+            "Expression": "-120 deg"
+          },
+          {
+            "NodeId": "MSQITEja/hU/7pc7R",
+            "ParameterId": "limitAxialZMax",
+            "Value": 0,
+            "Expression": "120 deg"
+          }
+        ]
+      },
+      {
+        "FeatureType": "mate",
+        "Name": "J6 (A6)",
+        "FeatureId": "MInufg9uQUIgo8d9Y",
+        "Parameters": [
+          {
+            "NodeId": "M3CEjhPT+QUxzvWt3",
+            "ParameterId": "mateType",
+            "Value": "REVOLUTE",
+            "Expression": ""
+          },
+          {
+            "NodeId": "MzuKeU1P2puYvff9m",
+            "ParameterId": "mateConnectorsQuery",
+            "Value": null,
+            "Expression": ""
+          },
+          {
+            "NodeId": "MOtx4ZEnlV+djEFJx",
+            "ParameterId": "primaryAxisAlignment",
+            "Value": false,
+            "Expression": ""
+          },
+          {
+            "NodeId": "McL75KpYsqWAwrCzw",
+            "ParameterId": "limitsEnabled",
+            "Value": true,
+            "Expression": ""
+          },
+          {
+            "NodeId": "M9vwuwiFFaAYVl3qk",
+            "ParameterId": "limitAxialZMin",
+            "Value": 0,
+            "Expression": "-350 deg"
+          },
+          {
+            "NodeId": "MN6nVA/ZNMPcI/9x5",
+            "ParameterId": "limitAxialZMax",
+            "Value": 0,
+            "Expression": "350 deg"
+          }
+        ]
+      }
+    ]
+  },
+  "BTDocumentElementInfo": {
+    "Id": "37ae041be2166f06ce459455",
+    "ElementType": "ASSEMBLY",
+    "PrettyType": "",
+    "Type": "Assembly",
+    "DataType": "onshape/assembly",
+    "Name": "RC-SIM - 6-Axis Robotic Arm Ride (Isaac Sim)",
+    "Filename": "",
+    "MicroversionId": "c24bc8a39ffde02ca54e8f1a",
+    "ForeignDataId": "",
+    "ThumbnailInfo": null
+  },
+  "NamedPositions": []
+}
